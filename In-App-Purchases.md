@@ -6,7 +6,7 @@ Below is the diagram of the IAP use case with the necessary components and inter
 **INSERT DIAGRAM**
 
 ### Creating SKUs
-While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic from third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
+While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic of third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
 
 You can check out the detailed guide to integrate the ASF SDK in its [official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK), but the interface to create SKUs is shown below.
 
@@ -43,7 +43,17 @@ appCoinsSdk.buy(SKU_GAS, this).subscribe(() -> {
 });
 ```
 
-This method abstracts the developer from the communication between the SDK and the Wallet, which is implemented while being compliant with the EIP681. Any Wallet or app compliant with it should be able to trigger a payment in the ASF Wallet. An example of an EIP681-compliant URI that triggers the payment of an in-app item is shown below.
+This method abstracts the developer from the communication between the SDK and the Wallet, which is implemented while being compliant with the EIP681. Any Wallet or app compliant with it should be able to trigger a payment in the ASF Wallet. An EIP681-compliant URI that triggers the payment of an in-app item has the structure shown below.
+```
+ethereum:APPC_CONTRACT_ADDR@CHAIN_ID/buy?uint256=SKU_PRICE&address=DEV_ADDR&store_address=STORE_ADDR&oem_address=OEM_ADDR&data=SKU_ID&iabContractAddress=IAB_CONTRACT_ADDR
 ```
 
-```
+Its parameters are:
+* APPC_CONTRACT_ADDR --> the smart contract address of the APPC token, which is **0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db** and **0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3** for the mainnet and the Ropsten network, respectively
+* CHAIN_ID --> the ID of the chain to be used for the payment, where 1 is the ID of the mainnet and 3 is the ID of the Ropsten network
+* SKU_PRICE --> the price of the in-app item in Wei
+* DEV_ADDR --> the Ethereum address of the developer's wallet that should receive the corresponding share of the payment (85%)
+* STORE_ADDR --> the Ethereum address of the app store's wallet that should receive the corresponding share of the payment (10%)
+* OEM_ADDR --> the Ethereum address of the OEM's wallet that should receive the corresponding share of the payment (5%)
+* SKU_ID --> the ID of the SKU being bought in hexadecimal
+* IAB_CONTRACT_ADDR --> the address of the smart contract handling IAP, which is **0xb015D9bBabc472BBfC990ED6A0C961a90a482C57** and **0xB040e69BD4b1025EF6dA958CAc7464730933dB71** for the mainnet and the Ropsten network, respectively
