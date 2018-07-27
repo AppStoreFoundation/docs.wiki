@@ -49,11 +49,14 @@ ethereum:APPC_CONTRACT_ADDR@CHAIN_ID/buy?uint256=SKU_PRICE&address=DEV_ADDR&stor
 ```
 
 Its parameters are:
-* APPC_CONTRACT_ADDR --> the smart contract address of the APPC token, which is **0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db** and **0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3** for the mainnet and the Ropsten network, respectively
-* CHAIN_ID --> the ID of the chain to be used for the payment, where 1 is the ID of the mainnet and 3 is the ID of the Ropsten network
-* SKU_PRICE --> the price of the in-app item in Wei
-* DEV_ADDR --> the Ethereum address of the developer's wallet that should receive the corresponding share of the payment (85%)
-* STORE_ADDR --> the Ethereum address of the app store's wallet that should receive the corresponding share of the payment (10%)
-* OEM_ADDR --> the Ethereum address of the OEM's wallet that should receive the corresponding share of the payment (5%)
-* SKU_ID --> the ID of the SKU being bought in hexadecimal
-* IAB_CONTRACT_ADDR --> the address of the smart contract handling IAP, which is **0xb015D9bBabc472BBfC990ED6A0C961a90a482C57** and **0xB040e69BD4b1025EF6dA958CAc7464730933dB71** for the mainnet and the Ropsten network, respectively
+
+| Variable | Description | Possible Values |
+|--------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| APPC_CONTRACT_ADDR | The smart contract address of the APPC token | Mainnet --> 0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db <br> Ropsten --> 0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3 |
+| CHAIN_ID | The ID of the chain to be used for the payment | Mainnet --> 1 <br> Ropsten --> 3 |
+| SKU_PRICE | The price of the in-app item in **Wei** | - |
+| DEV_ADDR | The Ethereum address of the developer's wallet  that should receive the corresponding share of the payment (85%) | Any Ethereum wallet address |
+| STORE_ADDR | The Ethereum address of the app store's wallet that should receive the corresponding share of the payment (10%) | Any Ethereum wallet address |
+| OEM_ADDR | The Ethereum address of the OEM's wallet that should receive the corresponding share of the payment (5%) | Any Ethereum wallet address |
+| SKU_ID | The ID of the SKU being bought in hexadecimal | - |
+| IAB_CONTRACT_ADDR | The address of the smart contract handling IAP | Mainnet --> 0xb015D9bBabc472BBfC990ED6A0C961a90a482C57 <br> Ropsten --> 0xB040e69BD4b1025EF6dA958CAc7464730933dB71 |
