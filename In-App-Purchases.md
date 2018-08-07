@@ -1,9 +1,15 @@
 One of the use cases of the AppCoins Protocol is enabling in-app purchases (IAP) using Blockchain technology and the APPC token. By putting in-app purchases data in the Blockchain, developers can completely verify and validate purchases done by users in their apps. In addition, developers receive revenue generated from in-app purchases directly, thus avoiding the need for payment processing to be done by banks and by the app store, which means less fees and wait time.
 
-# IAP Use Case Components
-Below is the diagram of the IAP use case with the necessary components and interactions between them, which enable users to effectively pay for in-app items using APPC.
+# IAP Use Case Artefacts
+Below is the diagram of the IAP use case with the necessary artefacts and interactions between them, which enable users to effectively pay for in-app items using APPC.
 
-**INSERT DIAGRAM**
+The artefacts from the AppCoins Project used in the IAB use case are:
+* ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK))
+* ASF Wallet ([Google Play](https://play.google.com/store/apps/details?id=com.appcoins.wallet) & [Aptoide](https://appcoins-wallet.en.aptoide.com/?store-name=asf-store))
+* AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
+* IAP smart contract ([Mainnet](https://etherscan.io/address/0xb015D9bBabc472BBfC990ED6A0C961a90a482C57#code) & [Ropsten](https://ropsten.etherscan.io/address/0xe8b3f8df2b6b217da08e63fb38b80e982a6d0fe9#code))
+
+![](https://github.com/AppStoreFoundation/docs/blob/37eea95bf06ba1ba4b341583033b1ea9d660e137/images/iab_flow.png)
 
 ## Creating SKUs
 While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic of third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
@@ -32,6 +38,8 @@ You can check out the detailed guide to integrate the ASF SDK in its [official d
     return skus;
   }
 ```
+After the integration of the ASF SDK, the app should be built and uploaded to the App Stores of choice of the developer. The in-app billing management done by the ASF SDK works the same way in App Store that integrates with the AppCoins Protocol.
+
 ### Artefacts used:
 * ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK)) 
 
