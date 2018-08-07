@@ -9,7 +9,7 @@ The artefacts from the AppCoins Project used in the IAB use case are:
 * AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
 * IAP smart contract ([Mainnet](https://etherscan.io/address/0xb015D9bBabc472BBfC990ED6A0C961a90a482C57#code) & [Ropsten](https://ropsten.etherscan.io/address/0xe8b3f8df2b6b217da08e63fb38b80e982a6d0fe9#code))
 
-![](https://github.com/AppStoreFoundation/docs/blob/37eea95bf06ba1ba4b341583033b1ea9d660e137/images/iab_flow.png)
+![](https://github.com/AppStoreFoundation/docs/blob/master/images/iab_flow2.png)
 
 ## Creating SKUs
 While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic of third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
