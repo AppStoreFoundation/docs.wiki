@@ -1,11 +1,11 @@
 One of the use cases of the AppCoins Protocol is enabling in-app purchases (IAP) using Blockchain technology and the APPC token. By putting in-app purchases data in the Blockchain, developers can completely verify and validate purchases done by users in their apps. In addition, developers receive revenue generated from in-app purchases directly, thus avoiding the need for payment processing to be done by banks and by the app store, which means less fees and wait time.
 
-## IAP Use Case Components
+# IAP Use Case Components
 Below is the diagram of the IAP use case with the necessary components and interactions between them, which enable users to effectively pay for in-app items using APPC.
 
 **INSERT DIAGRAM**
 
-### Creating SKUs
+## Creating SKUs
 While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic of third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
 
 You can check out the detailed guide to integrate the ASF SDK in its [official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK), but the interface to create SKUs is shown below.
@@ -32,8 +32,10 @@ You can check out the detailed guide to integrate the ASF SDK in its [official d
     return skus;
   }
 ```
+### Artefacts used:
+* ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK)) 
 
-### Buying in-app items
+## Creating an in-app purchase
 When a user clicks in an in-app item to buy it, the ASF SDK interacts with the ASF Wallet for the payment to take place. The interface in the ASF SDK to start a payment in the ASF Wallet is the following:
 ```
 appCoinsSdk.buy(SKU_GAS, this).subscribe(() -> {
@@ -60,3 +62,39 @@ Its parameters are:
 | OEM <br> Address | The Ethereum address of the <br> OEM's wallet that should receive <br> the corresponding share of the payment (5%) | Any Ethereum wallet address |
 | SKU <br> ID | The ID of the SKU being <br> bought in hexadecimal | - |
 | IAB <br> Contract <br> Address | The address of the  <br> smart contract handling IAP | Mainnet --> 0xb015D9bBabc472BBfC990ED6A0C961a90a482C57 <br> Ropsten --> 0xB040e69BD4b1025EF6dA958CAc7464730933dB71 |
+
+### Artefacts used:
+* ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK))
+* ASF Wallet ([Google Play](https://play.google.com/store/apps/details?id=com.appcoins.wallet) & [Aptoide](https://appcoins-wallet.en.aptoide.com/?store-name=asf-store))
+
+# Performing a payment transaction
+Once in the ASF Wallet, the user will be able to pay using APPC for the chosen in-app item. The ASF Wallet use the `approve + buy` pattern to perform the payment in the Blockchain.
+
+These methods are coded in two different smart contracts that are included in the AppCoins Protocol:
+* The `approve` method is implemented in the AppCoins token smart contract
+* The `buy` method is implemented in the IAP smart contract
+
+The `approve` method is used when someone wants to give access to a certain amount of funds to someone else. It has the following signature:
+```
+function approve(address _spender, uint256 _value) public returns (bool success)
+```
+Therefore, when called, the caller of the `approve` method allows the `_spender` to have access to the `_value` of APPC and use it has needed. In this case, since it is the IAP smart contract that will do the revenue split to the developer, app store and OEM when an in-app purchase occurs and actually does the transfers, the user needs to give it access to the amount of APPC the in-app item costs. This `approve` transaction is sent to the Blockchain and signed by the user's wallet.
+
+As an example, assuming a purchase of an in-app item costing 10 APPC and the current address of the IAP smart contract being `0xb015D9bBabc472BBfC990ED6A0C961a90a482C57`, the `approve` method would be called with the signature:
+```
+approve(0xb015D9bBabc472BBfC990ED6A0C961a90a482C57, 1000000000000000000)
+```
+where `1000000000000000000` is the value in Wei of the 10 APPC.
+
+The ASF Wallet then calls the `buy` method in the IAP smart contract, which sends an event containing the transaction data to the Blockchain, which can be verified by anyone. The `buy` method has the following signature:
+```
+function buy(uint256 _amount, string _sku, address _addr_appc, address _dev, address _appstore, address _oem) public view returns (bool)
+```
+The caller informs the protocol that the `_sku_` was bought for `_amount` APPC and the revenue should be split by the developer, app stores with the addresses `_dev`, `_appstore` and `_oem`, respectively.
+
+The event is sent and the revenue split of the purchase is done, with 85% being sent to the developer, 10% to the app store and 5% to the OEM, as it is described in the technical whitepaper. The transfer of these amounts is done by the IAP smart contract in the name of the user calling the `buy` method. The smart contract can move those funds because previously it was given permission by the user with the `approve` method.
+
+### Artefacts used:
+* ASF Wallet ([Google Play](https://play.google.com/store/apps/details?id=com.appcoins.wallet) & [Aptoide](https://appcoins-wallet.en.aptoide.com/?store-name=asf-store))
+* AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
+* IAP smart contract ([Mainnet](https://etherscan.io/address/0xb015D9bBabc472BBfC990ED6A0C961a90a482C57#code) & [Ropsten](https://ropsten.etherscan.io/address/0xe8b3f8df2b6b217da08e63fb38b80e982a6d0fe9#code))
