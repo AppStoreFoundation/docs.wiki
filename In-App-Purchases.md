@@ -38,7 +38,7 @@ You can check out the detailed guide to integrate the ASF SDK in its [official d
     return skus;
   }
 ```
-After the integration of the ASF SDK, the app should be built and uploaded to the App Stores of choice of the developer. The in-app billing management done by the ASF SDK works the same way in App Store that integrates with the AppCoins Protocol.
+After the integration of the ASF SDK, the app should be built and uploaded to the App Stores of choice of the developer. The in-app billing management done by the ASF SDK works the same way in any App Store that integrates with the AppCoins Protocol.
 
 ### Artefacts used:
 * ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK)) 
