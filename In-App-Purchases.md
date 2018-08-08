@@ -53,7 +53,7 @@ appCoinsSdk.buy(SKU_GAS, this).subscribe(() -> {
 });
 ```
 
-This method abstracts the developer from the communication between the SDK and the Wallet, which is implemented while being compliant with the [EIP681](https://github.com/ethereum/EIPs/pull/681). Any Wallet or app compliant with it should be able to trigger a payment in the ASF Wallet. An EIP681-compliant URI that triggers the payment of an in-app item has the structure shown below.
+This method abstracts the developer from the communication between the SDK and the Wallet, which is implemented while being compliant with the [EIP681](https://github.com/ethereum/EIPs/pull/681) (now approved, so ERC681). Any Wallet or app compliant with it should be able to trigger a payment in the ASF Wallet. An EIP681-compliant URI that triggers the payment of an in-app item has the structure shown below.
 ```
 ethereum:APPC_CONTRACT_ADDR@CHAIN_ID/buy?uint256=SKU_PRICE&address=DEV_ADDR&store_address=STORE_ADDR&oem_address=OEM_ADDR&data=SKU_ID&iabContractAddress=IAB_CONTRACT_ADDR
 ```
