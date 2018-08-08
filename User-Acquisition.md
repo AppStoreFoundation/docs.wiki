@@ -1,6 +1,6 @@
 User Acquisition mechanisms in production today in the mobile space, and more specifically in the Android space, don't focus in improving users' experience. Android app developers have a hard time reaching end users and increasing their user base.
 
-The AppCoins Protocol proposes a disruptive solution, where users are rewarded for installing and **actually using** apps. Developers can create campaigns in the protocol for their apps and every time an attribution takes place, the users are automatically rewarded. In order to prove that a user actually used the an app, the AppCoins Protocol proposes a Proof-of-Attention mechanism, which states that the user spent at least 2 minutes using the app.
+The AppCoins Protocol proposes a disruptive solution, where users are rewarded for installing and **actually using** apps. Developers can create campaigns in the protocol for their apps and every time an attribution takes place, the users are automatically rewarded. In order to prove that a user actually used the an app, the AppCoins Protocol proposes a Proof-of-Attention (PoA) mechanism, which states that the user spent at least 2 minutes using the app.
 
 Different frontend solutions to display the available campaigns (offer walls) can be built on top of the protocol. An example **relying exclusively in the smart contract** managing campaign creation in the protocol can be seen [here](https://appstorefoundation.org/offer-wall).
 
