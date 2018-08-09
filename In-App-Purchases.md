@@ -9,7 +9,7 @@ The artefacts from the AppCoins Project used in the IAB use case are:
 * AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
 * IAP smart contract ([Mainnet](https://etherscan.io/address/0xb015D9bBabc472BBfC990ED6A0C961a90a482C57#code) & [Ropsten](https://ropsten.etherscan.io/address/0xe8b3f8df2b6b217da08e63fb38b80e982a6d0fe9#code))
 
-![](https://github.com/AppStoreFoundation/docs/blob/master/images/iab_flow2.png)
+![](https://github.com/AppStoreFoundation/docs/blob/master/images/iab_flow.png)
 
 ## Create SKUs
 While developing an app and integrating the App Store Foundation (ASF) SDK, the developer should create the SKUs and manage them inside the app. Since ASF is agnostic of third parties and is focused in developing the reference implementation of the AppCoins Protocol, there is no backend for managing SKUs and purchases. This means that both the definition and management of SKUs should be done inside the app and the ASF SDK.
@@ -44,13 +44,18 @@ After the integration of the ASF SDK, the app should be built and uploaded to th
 * ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK)) 
 
 ## Upload APK
+After integrating the ASF SDK, the developer should upload the resulting APK to an app store that integrates the AppCoins Protocol. The APK can be uploaded to one or several app stores, as it will work the same. The APK can be uploaded to an app store that is not compliant with the AppCoins Protocol, as the IAB flow will still work. However, the revenue share allocated to the app store will not go to any.
 
-## Shows impressions
+## Show impressions
+Once the developer uploads the app to an app store, the latter should show it to users to foster the AppCoins Protocol adoption. Since the app store earns a share of each in-app purchase, it has the incentive to increase the protocol's adoption.
 
-## Installs App / Broadcasts ETH addresses of app store and OEM
+## Install App / Broadcasts ETH addresses of app store and OEM
 
 
-## Initiates payment
+### Artefacts used:
+* ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK))
+
+## Initiate payment
 When a user clicks in an in-app item to buy it, the ASF SDK interacts with the ASF Wallet for the payment to take place. The interface in the ASF SDK to start a payment in the ASF Wallet is the following:
 ```
 appCoinsSdk.buy(SKU_GAS, this).subscribe(() -> {
@@ -82,7 +87,7 @@ Its parameters are:
 * ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK))
 * ASF Wallet ([Google Play](https://play.google.com/store/apps/details?id=com.appcoins.wallet) & [Aptoide](https://appcoins-wallet.en.aptoide.com/?store-name=asf-store))
 
-# Performs payment transaction
+## Perform payment transaction
 Once in the ASF Wallet, the user will be able to pay using APPC for the chosen in-app item. The ASF Wallet use the `approve + buy` pattern to perform the payment in the Blockchain.
 
 These methods are coded in two different smart contracts that are included in the AppCoins Protocol:
