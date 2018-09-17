@@ -2,6 +2,23 @@ User acquisition relies on campaigns created by developers wanting to promote th
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAquisitionFlow.png) 
 
+### User acquisition campaign creation
+A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign in the blockchain. Thus, campaign registration can be done through a web frontend. An example **relying exclusively in the smart contract** can be seen [here](https://www.appstorefoundation.org/campaign).
+
+In order to create a user acquisition campaign, a developer must provide the following information:
+
+| Name | Description |
+| --- | --- |
+| Package name | Package name of the app promoted in the campaign |
+| Start date | Date on which the campaign will start to be valid |
+| End date | Date on which the campaign will no longer be valid |
+| price | Value the developer is willing to pay for a single user acquisition |
+| budget | Total value a developer is willing to pay for the campaign |
+| App Vercode | Version codes of the app which are include in the user acquisition campaign |  
+| Country list | Countries where the campaign is valid (For country encoding see [asf-contracts wiki](https://github.com/AppStoreFoundation/asf-contracts/wiki)) |
+
+### Offer wall 
+
 ### Proof of attention specification
 Considering a base specification for user acquisition, a proof of attention is computed through the [ASF SDK](https://github.com/AppStoreFoundation/asf-sdk), once a supported application is opened by a user for the first time. A proof of attention is computed during the time a user is using the application and ends it's computation after 2 minutes of continuous use of the application by the user. 
 
