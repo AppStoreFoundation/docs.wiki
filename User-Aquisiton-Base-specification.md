@@ -1,1 +1,1 @@
-user aquisiton
+### Proof of attention specification
