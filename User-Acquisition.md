@@ -19,7 +19,7 @@ The artefacts from the AppCoins Project used in the User Acquisition use case ar
 
 
 ### Campaign creation
-A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign in the blockchain. Thus, campaign registration can be done through a web frontend. An example **relying exclusively in the smart contract** can be seen [here](https://www.appstorefoundation.org/campaign).
+A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign in the blockchain. Thus, campaign registration can be done through a web frontend. An example **relying exclusively in the smart contract** can be seen [here](https://www.appstorefoundation.org/campaign). 
 
 In order to create a user acquisition campaign, a developer must provide the following information:
 
@@ -32,6 +32,12 @@ In order to create a user acquisition campaign, a developer must provide the fol
 | budget | Total value a developer is willing to pay for the campaign |
 | App Vercode | Version codes of the app which are include in the user acquisition campaign |  
 | Country list | Countries where the campaign is valid (For country encoding see [asf-contracts wiki](https://github.com/AppStoreFoundation/asf-contracts/wiki)) |
+
+Creating a campaign is also possible directly using `createCampaign` function from Advertisement smart contract.
+
+```
+createCampaign ( string packageName, uint[3] countries, uint[] vercodes, uint price, uint budget, uint startDate, uint endDate)
+```
 
 Once a campaign is created, events `CampaignCreated` and `CampaignInformation` are emitted. 
 ```
@@ -86,6 +92,11 @@ When submitting a proof of attention to the blockchain additional information is
 | OEM Address | OEM who will receive OEM share of the proof of attention |
 | Country Code | Country from which the proof-of-attention was submitted |
  
+A proof of attention submission can be done through `registerPoA` function of the advertisement contract.
+```
+function registerPoA ( string packageName, bytes32 bidId, uint64[] timestampList, uint64[] nonces, address appstore, address oem, string walletName, bytes2 countryCode) 
+```
+
 Once the smart contract verifies the validity of the proof of attention, the amount of AppCoins defined for each installation will be transferred. When an error occurs validating the submitted proof of attention, the user will not be rewarded. The following events can be emitted by the smart contract as result of processing a proof of attention:
 
 | Event Type | Message | Sumbmission Result |
