@@ -47,7 +47,7 @@ Through a offer wall a user is expected to get all active campaigns and download
 * Application's developer name
 * Reward a user gets for a proof of attention submission
 
-Once a user downloads an application from the offer wall and opens it for the first time, a proof of attention is calculated. Any offer wall is required to rely on a service to obtain campaign information, as the smart contract do not provide any methods to get Application's developer, name or package name. This information can be obtained by reading Ethereum blockchain events emmited from the Advertisement contract. 
+Once a user downloads an application from the offer wall and opens it for the first time, a proof of attention is calculated. Any offer wall is required to rely on a service to obtain campaign information, as the smart contract do not provide any methods to get Application's developer, name or package name. This information can be obtained by reading Ethereum blockchain events emitted from the Advertisement contract. 
 
 ### Proof of attention specification
 Considering a base specification for user acquisition, a proof of attention is computed through the [ASF SDK](https://github.com/AppStoreFoundation/asf-sdk), once a supported application is opened by a user for the first time. A proof of attention is computed during the time a user is using the application and ends it's computation after 2 minutes of continuous use of the application by the user. 
