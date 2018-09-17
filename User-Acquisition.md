@@ -16,3 +16,5 @@ The artefacts from the AppCoins Project used in the User Acquisition use case ar
 * ASF Wallet ([Google Play](https://play.google.com/store/apps/details?id=com.appcoins.wallet) & [Aptoide](https://appcoins-wallet.en.aptoide.com/?store-name=asf-store))
 * AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
 * User Acquisition smart contract ([Mainnet](https://etherscan.io/address/0x2b3b93E6a7c56A90c6679da2e8E522Fb292f4B89#code) & [Ropsten](https://ropsten.etherscan.io/address/0x6dbF56Dde265e8E20C81Ac91F3a46cDf4B367104#code))
+
+
