@@ -34,6 +34,8 @@ In order to create a user acquisition campaign, a developer must provide the fol
 | Country list | Countries where the campaign is valid (For country encoding see [asf-contracts wiki](https://github.com/AppStoreFoundation/asf-contracts/wiki)) |
 
 ### Offer wall 
+An offer wall is presented as a web frontend enabling a user to access user acquisition campaigns. As presented a demo of this feature can be found [here](https://appstorefoundation.org/offer-wall).
+Through a offer wall a user is expected to get all active campaigns and download the applications
 
 ### Proof of attention specification
 Considering a base specification for user acquisition, a proof of attention is computed through the [ASF SDK](https://github.com/AppStoreFoundation/asf-sdk), once a supported application is opened by a user for the first time. A proof of attention is computed during the time a user is using the application and ends it's computation after 2 minutes of continuous use of the application by the user. 
