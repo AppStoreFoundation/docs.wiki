@@ -8,7 +8,7 @@ Different frontend solutions to display the available campaigns (offer walls) ca
 
 Below is a diagram showing the different artefacts that compose the User Acquisition use case in its most pure form (i.e. not relying on any third-party except for the Ethereum Blockchain), and the interactions between them that make possible that developers reward users for using their apps.
 
-**INSERT DIAGRAM**
+![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/RegisterPoABase.png) 
 
 The artefacts from the AppCoins Project used in the User Acquisition use case are:
 
