@@ -1,0 +1,1 @@
+A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user aquisition campaigns.
