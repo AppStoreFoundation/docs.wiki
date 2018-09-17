@@ -99,4 +99,5 @@ Once the smart contract verifies the validity of the proof of attention, the amo
 | Error | "registerPoA", "User already registered a proof of attention for this campaign" | :x: |
 
 :heavy_check_mark:  - Proof of attention accepted
+
 :x: - Proof of attention rejected
