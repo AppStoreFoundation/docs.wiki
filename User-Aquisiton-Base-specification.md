@@ -1,4 +1,6 @@
-User acquisition relies on campaigns created by developers wanting to promote their applications to users. As a user installs an application from an active user acquisition campaign, a Proof of attention starts to be computed. In this Section we will start by specifying the constitution of a Proof of attention and how it is computed, validated (through a smart contract) and how a user is rewarded.
+User acquisition relies on campaigns created by developers wanting to promote their applications to users. As a user installs an application from an active user acquisition campaign, a Proof of attention starts to be computed. In this Section we will start by specifying the constitution of a Proof of attention and how it is computed, validated (through a smart contract) and how a user is rewarded. 
+
+![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAquisitionFlow.png) 
 
 ### Proof of attention specification
 Considering a base specification for user acquisition, a proof of attention is computed through the [ASF SDK](https://github.com/AppStoreFoundation/asf-sdk), once a supported application is opened by a user for the first time. A proof of attention is computed during the time a user is using the application and ends it's computation after 2 minutes of continuous use of the application by the user. 
