@@ -40,7 +40,7 @@ When submitting a proof of attention to the blockchain additional information is
 Once the smart contract verifies the validity of the proof of attention, the amount of AppCoins defined for each installation will be transferred. When an error occurs validating the submitted proof of attention, the user will not be rewarded. The following events can be emitted by the smart contract as result of processing a proof of attention:
 
 | Event Type | Message | Sumbmission Result |
-| --- | --- | --- |
+| --- | --- | :---: |
 | PoARegistered | bid , PackageName, 12 timestatmps, 12 nonces, walletName, countryCode | :heavy_check_mark: |
 | Error | "registerPoA", "Registering a Proof of attention to a invalid campaign" | :x: |
 | Error | "registerPoA", "Proof-of-attention should have exactly 12 proofs" | :x: |
