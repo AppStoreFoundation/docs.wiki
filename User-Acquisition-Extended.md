@@ -80,6 +80,8 @@ if finalHash starts with 4 leading zeros:
 else:
   return invalid
 ```
+In addition to verifying the proof of attention submitted, the third-party's back-end will verify if the user's address has already converted the campaign. 
+
 In case the proof of attention is incorrect, an error message should be returned by the back-end service. 
 
 | Error message | cause |
