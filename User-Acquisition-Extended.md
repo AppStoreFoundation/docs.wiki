@@ -1,0 +1,88 @@
+A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require sometime in order for the transaction to be processed by the network. Thus an extension to the AppCoins Protocol is provided, depending on a third party to validate and submit the proof of attention.
+
+## User Acquisition Artefacts
+
+Below is a diagram showing the different artefacts that compose the User Acquisition use case through a third party and the Ethereum Blockchain, and the interactions between them that make possible that developers reward users for using their apps.
+
+<!--- ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAquisitionExtended.png) -->
+
+The artefacts from the AppCoins Project used in the User Aquisition Extended use case are:
+* Third-pary SDK
+* Third-pary Wallet
+* AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
+* User Acquisition Extended smart contract
+
+### Create a campaign
+A developer interested in promoting his application through the User Acquisition mechanism is required to register a camapaign to a certified third-party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
+
+In order to create a user aquisition campaing, a developer must provide the same information required for the base User Acquisition use case:
+
+| Name | Description |
+| --- | --- |
+| Package name | Package name of the app promoted in the campaign |
+| Start date | Date on which the campaign will start to be valid |
+| End date | Date on which the campaign will no longer be valid |
+| price | Value the developer is willing to pay for a single user acquisition |
+| budget | Total value a developer is willing to pay for the campaign |
+| App Vercode | Version codes of the app which are include in the user acquisition campaign |  
+| Country list | Countries where the campaign is valid (For country encoding see [asf-contracts wiki](https://github.com/AppStoreFoundation/asf-contracts/wiki)) |
+
+In addition, AppCoins Protocol extension for User Acquisition allows the developer to specify if the campaign is subject to ip validation. On the other hand, through a third-party it is possible to verify if the Poof of attention registration is coming from a country included in the campaign reliably.
+
+### Offer wall
+An offer wall similar to the the one described for the [base User Acquisition use case](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) will be presented either by the third-party or any other interested party. As in the base User Acquisition use case, an offer wall is expected to provide, for each campaign:
+* Application name
+* Application's developer name
+* Reward a user gets for a proof of attention submission
+
+Once a user downloads an application from the offer wall and opens it for the first time, a proof of attention is calculated.
+
+### Proof of attention specification
+
+Regarding proof of attention specification, the proposed protocol extension provides additional information for each proof of attention registered. Using the proposed protocol extension for User acquisition, the proof of attention is calculated as specified in the [AppCoins base protocol](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition).
+
+A proof of attention is specified as in the base protocol:
+
+| Name | Description |
+| --- | --- |
+| bidId | Campaign id to which the proof of attention refers |
+| Package name | Package name of the app promoted in the campaign |
+| 12 nonces | List of nonces calculated using the above mentioned algorithm |
+| 12 timestamps | List of timestamps used to calculate the corresponding nonces |
+
+In addition, the proof of attention contains:
+
+| Name | Description |
+| --- | --- |
+| IP | IP address of the user submitting the proof |
+| Country code | Country from which the proof of attention is sent |
+| Wallet Name | Campaign id to which the proof of attention refers |
+| AppStore Address | Appstore who will receive appstore share of the proof of attention |
+| OEM Address | OEM who will receive OEM share of the proof of attention |
+
+Once a proof of attention is computed, the third-party SDK is responsible to submit the proof to the third-party's back-end in order for the proof to be signed. In addition, the third-party verifies the proof of attention through the same algorithm used for the base User Acquisition use case, as follows:
+```python 
+byteArray = packageName
+for timestamp in timestampList:
+   byteArray += timestamp
+
+firstHash = sha256(byteArray)
+
+byteArray2 = [] 
+for nonce in nonceList:
+   byteArray2 += nonce
+byteArray2 += firstHash
+
+finalHash = sha256(byteArray2)
+
+if finalHash starts with 4 leading zeros:
+  return valid
+else:
+  return invalid
+```
+Once the validation is done by the third-party's back-end, the proof of attention is signed by the third-party's private key used for interacting with the Ethereum Blockchain.
+
+**ADD SIGNATURE METHOD**
+
+As the proof is signed, the signed proof is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
+
