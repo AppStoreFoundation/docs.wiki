@@ -16,6 +16,7 @@ The artefacts from the AppCoins Project used in the User Aquisition Extended use
 A developer interested in promoting his application through the User Acquisition mechanism is required to register a camapaign to a certified third-party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
 
 In order to create a user aquisition campaing, a developer must provide the same information required for the base User Acquisition use case:
+
 | Name | Description |
 | --- | --- |
 | Package name | Package name of the app promoted in the campaign |
