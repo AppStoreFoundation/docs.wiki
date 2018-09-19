@@ -84,7 +84,7 @@ In case the proof of attention is incorrect, an error message should be returned
 
 | Error message | cause |
 | --- | --- |
-| Malformed proof | wrong number of nonces or timestamps provided |
+| Malformed proof | Wrong number of nonces or timestamps provided |
 | Invalid nonce | At least one nonce is not valid |
 | Campaign does not exist | Campaign id is not registered |
 | Campaign is not valid | Campaign was disabled or no longer valid |
