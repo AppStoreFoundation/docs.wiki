@@ -4,7 +4,7 @@ A user acquisition mechanism relying solely on the blockchain, as proposed by th
 
 Below is a diagram showing the different artefacts that compose the User Acquisition use case through a third party and the Ethereum Blockchain, and the interactions between them that make possible that developers reward users for using their apps.
 
-<!--- ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAquisitionExtended.png) -->
+![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAcquisitionExtended.png)
 
 The artefacts from the AppCoins Project used in the User Aquisition Extended use case are:
 * Third-pary SDK
