@@ -80,7 +80,19 @@ if finalHash starts with 4 leading zeros:
 else:
   return invalid
 ```
-Once the validation is done by the third-party's back-end, the proof of attention is signed by the third-party's private key used for interacting with the Ethereum Blockchain.
+In case the proof of attention is incorrect, an error message should be returned by the back-end service. 
+
+| Error message | cause |
+| --- | --- |
+| Malformed proof | wrong number of nonces or timestamps provided |
+| Invalid nonce | At least one nonce is not valid |
+| Campaign does not exist | Campaign id is not registered |
+| Campaign is not valid | Campaign was disabled or no longer valid |
+| Invalid county | Campaign is not valid for the user's country|
+| Maximum daily conversions exceeded | Maximum daily conversion for a campaign in a single IP exceeded |
+
+
+Considering the validation is done by the third-party's back-end, the proof of attention is signed by the third-party's private key used for interacting with the Ethereum Blockchain.
 
 **ADD SIGNATURE METHOD**
 
