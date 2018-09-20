@@ -102,7 +102,11 @@ Considering the validation is done by the third-party's back-end, the proof of a
 
 ipHash = sha256(ipAddress)
 
-txid = merkleTree(CampaingId,advertisementAddress,ipHash,userAddress,timestamps[0],nonces[0])
+txid = merkleTree(CampaingId,
+                 advertisementAddress,
+                 ipHash,
+                 userAddress,
+                 timestamps[0],nonces[0])
 
 return sign(txid), txid
 ```
