@@ -60,6 +60,8 @@ In addition, the proof of attention contains:
 | AppStore Address | Appstore who will receive appstore share of the proof of attention |
 | OEM Address | OEM who will receive OEM share of the proof of attention |
 
+#### Proof validation
+
 Once a proof of attention is computed, the third-party SDK is responsible to submit the proof to the third-party's back-end in order for the proof to be signed. In addition, the third-party verifies the proof of attention through the same algorithm used for the base User Acquisition use case, as follows:
 ```python 
 byteArray = packageName
@@ -100,3 +102,10 @@ Considering the validation is done by the third-party's back-end, the proof of a
 
 As the proof is signed, the signed proof is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
 
+#### Proof submission
+
+The third-pary's Wallet is then responsible to submit the signed proof of attention to a third-party's back-end on which the proof is sent to the blockchain in order to provide the campaign funds to the user. 
+
+**ADD VERIFICATION METHOD**
+
+Through this method, a third-party is able to submit signed proofs of attention in bulk at a frequency defined by the third-party. Once a certified third-party submits signed proofs of attention to the blockchain, the smart contract validates the proofs of attention using the method defined earlier in this section for proof validation. As the submitted signatures are validated in the smart contract, the reward for each proof of attention is provided to the third-party, which will latter provide the reward to the user internally. Thus a user will be able to spend the reward for proofs of attention submitted through this method in the third-party's partner applications.
