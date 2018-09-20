@@ -116,11 +116,12 @@ Being the ipHash the hash of the Ip submitting the proof for signing and userAdd
 
 The third-party's Wallet is then responsible to submit the signed proof of attention to a third-party's back-end on which the proof is sent to the blockchain in order to provide the campaign funds to the user. The third-party will then execute:
 
-'''
+```python
+
 checkSignature(sign(txid), txid)
-if !alreadySubmitted(txid):
+if not alreadySubmitted(txid):
    addToBulkList(txid);
 
-'''
+```
 
 Through this method, a third-party is able to submit signed proofs of attention in bulk, by making a merkle tree of the batch of transactions, at a frequency defined by the third-party. Once a certified third-party submits signed proofs of attention to the blockchain, the smart contract validates . As the submitted signatures are validated in the smart contract, the reward for each proof of attention is provided to the third-party, which will latter provide the reward to the user internally. Thus a user will be able to spend the reward for proofs of attention submitted through this method in the third-party's partner applications.
