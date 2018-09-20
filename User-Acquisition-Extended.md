@@ -98,7 +98,14 @@ In case the proof of attention is incorrect, an error message should be returned
 
 Considering the validation is done by the third-party's back-end, the proof of attention is signed by the third-party's private key used for interacting with the Ethereum Blockchain.
 
-**ADD SIGNATURE METHOD**
+```python
+
+ipHash = sha256(ipAddress)
+
+txid = merkleTree(CampaingId,advertisementAddress,ipHash,userAddress,timestamps[0],nonces[0])
+
+return sign(txid), txid
+```
 
 As the proof is signed, the signed proof is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
 
