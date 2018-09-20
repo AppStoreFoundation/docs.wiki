@@ -106,12 +106,11 @@ txid = merkleTree(CampaingId,advertisementAddress,ipHash,userAddress,timestamps[
 
 return sign(txid), txid
 ```
-
-As the proof is signed, the signed proof is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
+Being the ipHash the hash of the Ip submitting the proof for signing and userAddress the user's wallet address submitting the request. As the proof is signed, the signed proof along with a transaction id is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
 
 #### Proof submission
 
-The third-pary's Wallet is then responsible to submit the signed proof of attention to a third-party's back-end on which the proof is sent to the blockchain in order to provide the campaign funds to the user. 
+The third-party's Wallet is then responsible to submit the signed proof of attention to a third-party's back-end on which the proof is sent to the blockchain in order to provide the campaign funds to the user. 
 
 **ADD VERIFICATION METHOD**
 
