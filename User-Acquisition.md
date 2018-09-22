@@ -30,8 +30,8 @@ In order to create a user acquisition campaign, a developer must provide the fol
 | Package name | Package name of the app promoted in the campaign |
 | Start date | Date on which the campaign will start to be valid |
 | End date | Date on which the campaign will no longer be valid |
-| price | Value the developer is willing to pay for a single user acquisition |
-| budget | Total value a developer is willing to pay for the campaign |
+| Price | Value the developer is willing to pay for a single user acquisition |
+| Budget | Total value a developer is willing to pay for the campaign |
 | App Vercode | Version codes of the app which are include in the user acquisition campaign |  
 | Country list | Countries where the campaign is valid (For country encoding see [asf-contracts wiki](https://github.com/AppStoreFoundation/asf-contracts/wiki)) |
 
