@@ -8,7 +8,7 @@ Developers that want to integrate In-App Purchases and Ad rewards SDK have speci
 
 The AppCoins protocol is organised in two layers:
 * ![Protocol Base](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-base-bt.png): the base protocol with fully decentralized flows
-* ![Protocol Extended](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-extended-bt.png): extended features partially off-chain and webservices flows, to optimize price and performance
+* ![Protocol Extended](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-extended-bt.png): extended features partially off-chain and depending on webservices flows, to optimize price and performance
 
 For general information regarding the App Store Foundation and its work, check out [appstorefoundation.org](https://appstorefoundation.org).
 
