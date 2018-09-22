@@ -16,7 +16,7 @@ For general information regarding the App Store Foundation and its work, check o
 
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
-![AppCoins Protocol - Distributed and Trusted App-based Transactions Protocol ](/images/coverProtocol.png)
+![AppCoins Protocol - Distributed and Trusted App-based Transactions Protocol ](https://github.com/AppStoreFoundation/docs/blob/master/images/coverProtocol.png)
 
 ## What is the AppCoins Protocol ? 
 
@@ -83,13 +83,13 @@ ASF Wallet is an Ethereum ERC20 wallet supporting the follow features:
 
 * **Listing transactions**: ASF Wallet lists previous transactions and provides details on each one.
 
-![ASF Wallet screenshots](images/wallet_screenshot.png)
+![ASF Wallet screenshots](https://github.com/AppStoreFoundation/docs/blob/master/images/wallet_screenshot.png)
 
 ### SDK / Unity Plugin
 
 An Android [developer's SDK](https://github.com/AppStoreFoundation/asf-sdk/wiki) is provided by ASF to enable the integration of AppCoins in games and apps. This SDK and associated snippets makes it easier for the developer to support AppCoins In-App Purchases and User Acquisiton (proof-of-attention). Since Unity game engine is very popular among Android game developers, a [Unity Plugin](https://github.com/AppStoreFoundation/AppcoinsUnityPlugin) is also provided as an alternative method of integration.
 
-![ASF SDK](images/asf_sdk.png)
+![ASF SDK](https://github.com/AppStoreFoundation/docs/blob/master/images/asf_sdk.png)
  
 
 ### Smart Contracts
@@ -101,8 +101,7 @@ The parts of the App Store flows that require trust are usually coded in Solidit
 However, only essential actions are coded into the smart contracts because of the current poor performance and scalability of the blockchain. This trade off between decentralized and centralized is further explained in the [Protocol documentation](https://github.com/AppStoreFoundation/docs/wiki). 
 
 
-![ASF Smart contracts](images/asf_smartcontract.png)
-
+![ASF Smart contracts](https://github.com/AppStoreFoundation/docs/blob/master/images/asf_smartcontract.png)
 
 
 
