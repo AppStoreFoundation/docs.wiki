@@ -1,5 +1,7 @@
 Welcome to the AppCoins Protocol wiki!
 
+[![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
+
 This wiki is aimed at App Stores and Solutions Providers that want to integrate the protocol and understand how it can bring them value.
 
 Developers that want to integrate In-App Purchases and Ad rewards SDK have specific documentation: [SDK reference implementation](https://github.com/AppStoreFoundation/asf-sdk/blob/master/README.md) or [SDK extended implementation](https://github.com/Aptoide/appcoins-iab-sample/blob/master/README.md) by BDS (ASF certified partner). There is also a [Unity plugin](https://github.com/Aptoide/bds-unity-plugin/releases).
