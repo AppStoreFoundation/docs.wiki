@@ -2,7 +2,7 @@
 
 A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require sometime in order for the transaction to be processed by the network. Thus an extension to the AppCoins Protocol is provided, depending on a third party to validate and submit the proof of attention.
 
-## User Acquisition Artefacts
+## User Acquisition Artefacts ![Protocol Extended](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-extended-bt.png)
 
 Below is a diagram showing the different artefacts that compose the User Acquisition use case through a third party and the Ethereum Blockchain, and the interactions between them that make possible that developers reward users for using their apps.
 
