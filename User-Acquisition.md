@@ -20,7 +20,7 @@ The artefacts from the AppCoins Project used in the User Acquisition use case ar
 * User Acquisition smart contract ([Mainnet](https://etherscan.io/address/0x2b3b93E6a7c56A90c6679da2e8E522Fb292f4B89#code) & [Ropsten](https://ropsten.etherscan.io/address/0x6dbF56Dde265e8E20C81Ac91F3a46cDf4B367104#code))
 
 
-### Campaign creation ![Protocol Base](https:  github.com AppStoreFoundation docs blob master images protocol base bt.png)
+### Campaign creation 
 A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign in the blockchain. Thus, campaign registration can be done through a web frontend. An example **relying exclusively in the smart contract** can be seen [here](https://www.appstorefoundation.org/campaign). 
 
 In order to create a user acquisition campaign, a developer must provide the following information:
