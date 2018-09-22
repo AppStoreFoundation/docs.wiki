@@ -12,7 +12,7 @@ The AppCoins protocol is organised in two layers:
 
 For general information regarding the App Store Foundation and its work, check out [appstorefoundation.org](https://appstorefoundation.org).
 
-# AppCoins Protocol Definition
+# AppCoins Protocol Introduction 
 
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
