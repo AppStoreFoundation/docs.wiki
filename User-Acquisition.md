@@ -6,7 +6,7 @@ The AppCoins Protocol proposes a different approach, where users are rewarded fo
 
 Different frontend solutions to display the available campaigns (offer walls) can be built on top of the protocol. An example **relying exclusively in the smart contract** managing campaign creation in the protocol can be seen [here](https://appstorefoundation.org/offer-wall).
 
-## User Acquisition Artefacts
+## User Acquisition Artefacts ![Protocol Base](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-base-bt.png)
 
 Below is a diagram showing the different artefacts that compose the User Acquisition use case in its most pure form (i.e. not relying on any third-party except for the Ethereum Blockchain), and the interactions between them that make possible that developers reward users for using their apps.
 
