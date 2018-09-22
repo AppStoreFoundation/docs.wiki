@@ -6,7 +6,7 @@ The AppCoins Protocol proposes a different approach, where users are rewarded fo
 
 Different frontend solutions to display the available campaigns (offer walls) can be built on top of the protocol. An example **relying exclusively in the smart contract** managing campaign creation in the protocol can be seen [here](https://appstorefoundation.org/offer-wall).
 
-## User Acquisition Artefacts 
+## User Acquisition Artefacts  ![Protocol Base](https:  github.com AppStoreFoundation docs blob master images protocol base bt.png)
 
 Below is a diagram showing the different artefacts that compose the User Acquisition use case in its most pure form (i.e. not relying on any third-party except for the Ethereum Blockchain), and the interactions between them that make possible that developers reward users for using their apps.
 
@@ -20,7 +20,7 @@ The artefacts from the AppCoins Project used in the User Acquisition use case ar
 * User Acquisition smart contract ([Mainnet](https://etherscan.io/address/0x2b3b93E6a7c56A90c6679da2e8E522Fb292f4B89#code) & [Ropsten](https://ropsten.etherscan.io/address/0x6dbF56Dde265e8E20C81Ac91F3a46cDf4B367104#code))
 
 
-### Campaign creation
+### Campaign creation ![Protocol Base](https:  github.com AppStoreFoundation docs blob master images protocol base bt.png)
 A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign in the blockchain. Thus, campaign registration can be done through a web frontend. An example **relying exclusively in the smart contract** can be seen [here](https://www.appstorefoundation.org/campaign). 
 
 In order to create a user acquisition campaign, a developer must provide the following information:
