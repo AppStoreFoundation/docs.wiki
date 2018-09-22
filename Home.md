@@ -16,8 +16,7 @@ For general information regarding the App Store Foundation and its work, check o
 
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
-
-![AppCoins Protocol - Distributed and Trusted App-based Transactions Protocol ](images/coverProtocol.png)
+![AppCoins Protocol - Distributed and Trusted App-based Transactions Protocol ](/images/coverProtocol.png)
 
 ## What is the AppCoins Protocol ? 
 
