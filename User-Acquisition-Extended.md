@@ -1,6 +1,6 @@
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
-A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require sometime in order for the transaction to be processed by the network. Thus an extension to the AppCoins Protocol is provided, depending on a third party to validate and submit the proof of attention.
+A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require some time in order for the transaction to be processed by the network. Thus, an extension to the AppCoins Protocol is provided, depending on a third party to validate and submit the proof of attention.
 
 ## User Acquisition Artefacts ![Protocol Extended](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-extended-bt.png)
 
@@ -56,15 +56,13 @@ In addition, the proof of attention contains:
 
 | Name | Description |
 | --- | --- |
-| IP | IP address of the user submitting the proof |
-| Country code | Country from which the proof of attention is sent |
 | Wallet Name | Campaign id to which the proof of attention refers |
 | AppStore Address | Appstore who will receive appstore share of the proof of attention |
 | OEM Address | OEM who will receive OEM share of the proof of attention |
 
 #### Proof validation
 
-Once a proof of attention is computed, the third-party SDK is responsible to submit the proof to the third-party's back-end in order for the proof to be signed. In addition, the third-party verifies the proof of attention through the same algorithm used for the base User Acquisition use case, as follows:
+Once a proof of attention is computed, the third-party SDK is responsible to submit the proof to the third-party's back-end in order for the proof to be signed. During this step, the server side is responsible for registering the IP from which the proof of attention was submitted. In addition, the third-party verifies the country from which the proof is submitted based on the user's IP,  the proof of attention is then validated through the same algorithm used for the base User Acquisition use case, as follows:
 ```python 
 byteArray = packageName
 for timestamp in timestampList:
