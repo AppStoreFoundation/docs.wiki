@@ -8,16 +8,16 @@ Below is a diagram showing the different artefacts that compose the User Acquisi
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAcquisitionExtended.png)
 
-The artefacts from the AppCoins Project used in the User Aquisition Extended use case are:
-* Third-pary SDK
-* Third-pary Wallet
+The artefacts from the AppCoins Project used in the User Acquisition Extended use case are:
+* Third-party SDK
+* Third-party Wallet
 * AppCoins token smart contract ([Mainnet](https://etherscan.io/address/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db#code) & [Ropsten](https://ropsten.etherscan.io/address/0xab949343E6C369C6B17C7ae302c1dEbD4B7B61c3#code))
 * User Acquisition Extended smart contract
 
 ### Create a campaign
-A developer interested in promoting his application through the User Acquisition mechanism is required to register a camapaign to a certified third party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
+A developer interested in promoting his application through the User Acquisition mechanism is required to register a campaign to a certified third party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
 
-In order to create a user aquisition campaing, a developer must provide the same information required for the base User Acquisition use case:
+In order to create a user acquisition campaign, a developer must provide the same information required for the base User Acquisition use case:
 
 | Name | Description |
 | --- | --- |
@@ -130,7 +130,7 @@ As the submitted signatures are validated in the smart contract, the reward for 
 
 ## Use case example
 
-Considering a campaign created based on the extended user aquisition use case suggested, we will go over each step taken and how the user will be rewarded. Let's imagine [Trivial Drive](https://asf-store.store.aptoide.com/app/market/com.asfoundation.trivialdrivesample/13/37019460/Trivial+Drive+ASF+Sample) developer has a campaign created through a third-party. 
+Considering a campaign created based on the extended user acquisition use case suggested, we will go over each step taken and how the user will be rewarded. Let's imagine [Trivial Drive](https://asf-store.store.aptoide.com/app/market/com.asfoundation.trivialdrivesample/13/37019460/Trivial+Drive+ASF+Sample) developer has a campaign created through a third-party. 
 
 | Transaction     | User | Developer | Store | OEM | Advertising Contract | Third-party | Third-party (Fee) | User (Third-party) |Developer (Third-party) | Store (Third-party) | OEM (Third-party) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
