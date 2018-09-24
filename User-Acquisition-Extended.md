@@ -1,10 +1,10 @@
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
-A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require some time in order for the transaction to be processed by the network. Thus, an extension to the AppCoins Protocol is provided, depending on a third party to validate and submit the proof of attention.
+A user acquisition mechanism relying solely on the blockchain, as proposed by the [base implementation](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition) of the AppCoins Protocol, provides extreme transparency and a solution with no need for third-parties to manage and process user acquisition campaigns. However, this approach requires the user to support network fees when submitting a proof of attention. Furthermore, depending on the gas price provided by the user, when submitting the proof of attention, this process may require some time in order for the transaction to be processed by the network. Thus, an extension to the AppCoins Protocol is provided, depending on a third-party to validate and submit the proof of attention.
 
 ## User Acquisition Artefacts ![Protocol Extended](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-extended-bt.png)
 
-Below is a diagram showing the different artefacts that compose the User Acquisition use case through a third party and the Ethereum Blockchain, and the interactions between them that make possible that developers reward users for using their apps.
+Below is a diagram showing the different artefacts that compose the User Acquisition use case through a third-party and the Ethereum Blockchain, and the interactions between them that make possible that developers reward users for using their apps.
 
 ![AsIs](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/UserAcquisitionExtended.png)
 
@@ -15,7 +15,7 @@ The artefacts from the AppCoins Project used in the User Aquisition Extended use
 * User Acquisition Extended smart contract
 
 ### Create a campaign
-A developer interested in promoting his application through the User Acquisition mechanism is required to register a camapaign to a certified third-party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
+A developer interested in promoting his application through the User Acquisition mechanism is required to register a camapaign to a certified third party how will be responsible for storing campaign's information and add the required information to the blockchain. A campaign created through the User Acquisition extension will depend on a third-party providing a web frontend to create a campaign.
 
 In order to create a user aquisition campaing, a developer must provide the same information required for the base User Acquisition use case:
 
@@ -96,7 +96,7 @@ In case the proof of attention is incorrect, an error message should be returned
 | Maximum daily conversions exceeded | Maximum daily conversion for a campaign in a single IP exceeded |
 
 
-Considering the validation is done by the third-party's back-end, the proof of attention is signed by the third-party's private key used for interacting with the Ethereum Blockchain.
+Considering the validation is done by the third-party's back-end, the proof of attention is signed by the third party's private key used for interacting with the Ethereum Blockchain.
 
 ```python
 
@@ -110,7 +110,7 @@ txid = merkleTree(CampaingId,
 
 return sign(txid), txid
 ```
-Being the ipHash the hash of the Ip submitting the proof for signing and userAddress the user's wallet address submitting the request. As the proof is signed, the signed proof along with a transaction id is sent back to the third-party's SDK which later submits to the third-party's Wallet. 
+Being the ipHash the hash of the Ip submitting the proof for signing and userAddress the user's wallet address submitting the request. As the proof is signed, the signed proof along with a transaction id is sent back to the third-party's SDK which later submits to the third party's Wallet. 
 
 #### Proof submission
 
@@ -127,3 +127,21 @@ if not alreadySubmitted(txid):
 Through this method, a third-party is able to submit signed proofs of attention in bulk, by making a merkle tree of the batch of transactions, at a frequency defined by the third-party. Once a certified third-party submits signed proofs of attention to the blockchain, the smart contract validates the sender is whitelisted. In order to submit a bulk proof of attention, the third-party is required to call `registerBulkPoA` function on the `Extended Advertisement` contract.
 
 As the submitted signatures are validated in the smart contract, the reward for each proof of attention is provided to the third-party, which will latter provide the reward to the user internally. Thus a user will be able to spend the reward for proofs of attention submitted through this method in the third-party's partner applications.
+
+## Use case example
+
+Considering a campaign created based on the extended user aquisition use case suggested, we will go over each step taken and how the user will be rewarded. Let's imagine [Trivial Drive](https://asf-store.store.aptoide.com/app/market/com.asfoundation.trivialdrivesample/13/37019460/Trivial+Drive+ASF+Sample) developer has a campaign created through a third-party. 
+
+| Transaction     | User | Developer | Store | OEM | Advertising Contract | Third-party | Third-party (Fee) | User (Third-party) |Developer (Third-party) | Store (Third-party) | OEM (Third-party) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|Campaign Creation|      |     |     |     |  30 | -30 | 1.2 | -31.2    |     |     |
+| Validate PoA 1  |      |     |   |  |  |  | | 8.5 | | 1.0 | 0.5 |
+| Validate PoA 2  |      |     |   |  |  |  |  | 8.5 | |  |  |
+| Bulk submission PoA  1 |  |     |   | | -10 | 10 | | | | | |
+| Bulk submission PoA  2 |  |     | 1.0 | 0.5 | -10 | 8.5 | | | | |
+| In App Purchase (extended) | | | | | | |  | -5 | 4.25 | 0.5 | 0.25 |   
+
+As the developer creates a campaign through the third-party, fees may apply, as in the table a 4% fee is applied by the third-party. The Appcoins are then transferred to the extended advertisement smart contract, in this case 30 AppCoins. Now two possible scenarios may arise as not all Stores and OEM's may be registered in the third-party's
+
+
+
