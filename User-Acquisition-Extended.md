@@ -135,13 +135,20 @@ Considering a campaign created based on the extended user aquisition use case su
 | Transaction     | User | Developer | Store | OEM | Advertising Contract | Third-party | Third-party (Fee) | User (Third-party) |Developer (Third-party) | Store (Third-party) | OEM (Third-party) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |Campaign Creation|      |     |     |     |  30 | -30 | 1.2 | -31.2    |     |     |
-| Validate PoA 1  |      |     |   |  |  |  | | 8.5 | | 1.0 | 0.5 |
-| Validate PoA 2  |      |     |   |  |  |  |  | 8.5 | |  |  |
+| Signed PoA 1  |      |     |   |  |  |  | | 8.5 | | 1.0 | 0.5 |
+| Signed PoA 2  |      |     |   |  |  |  |  | 8.5 | |  |  |
 | Bulk submission PoA  1 |  |     |   | | -10 | 10 | | | | | |
 | Bulk submission PoA  2 |  |     | 1.0 | 0.5 | -10 | 8.5 | | | | |
 | In App Purchase (extended) | | | | | | |  | -5 | 4.25 | 0.5 | 0.25 |   
 
-As the developer creates a campaign through the third-party, fees may apply, as in the table a 4% fee is applied by the third-party. The Appcoins are then transferred to the extended advertisement smart contract, in this case 30 AppCoins. Now two possible scenarios may arise as not all Stores and OEM's may be registered in the third-party's
+As the developer creates a campaign through the third-party, fees may apply, as in the table a 4% fee is applied by the third-party. The Appcoins are then transferred to the extended advertisement smart contract, in this case 30 AppCoins. Now two possible scenarios may arise as not all Stores and OEM's may be registered in the third-party's service, thus we present PoA 1 and PoA 2 use cases. 
+
+In case a user submits a signed PoA to the third-party's back-end, given both the Store and OEM are registered in the third-party's service, the AppCoins are off-chain transferred to the respective parties as shown in the above table. However, the reward is only transferred to the third-party's wallet once a bulk submission is made by the third-party (Bulk submission PoA  1). The upfront transfer of off-chain funds before bulk submitting the proofs, as presented in `Signed PoA 1` row, is up to the third-party.
+
+Given a Store or OEM is not registered in the third-party's service, user acquisition rewards (OEM/ Store shares) are directly transferred to OEM or Store Ethereum address. This use case is presented as `Signed PoA 2` and `Bulk submission PoA  2`. On the other hand, the OEM and Store, not registered in third-party's service, will only receive their user acquisition rewards once the third-party bulk submits the PoA's.
+
+Regarding in app purchases, this extension enables for complete off-chain in app purchases if all the parties are registered in third-party's service. This allows for less transaction costs and faster transactions between parties. 
+
 
 
 
