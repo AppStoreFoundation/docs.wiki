@@ -22,7 +22,7 @@ The AppCoins Protocol is an open, neutral and distributed platform for App Store
 
 It aims to mitigate the current inherent deficiencies of app stores. By marrying blockchain with app store technology, user acquisiton, in-app billing and app approval can be drastically improved and sped up through disintermediation and redistributing the unlocked value to end-users and developers. 
 
-“AppCoin” ERC20 token will be used by the developers to generate Revenues from In-App Purchases and to advertise their Apps to the users. From every advertising investment inside the app store, 85% goes to the user. The user can use those coins to buy items (in-app purchases) or to buy coins in the market, generating the return of the investment to the developers. In parallel, the User Acquisition and IAB transactions are used to establish the reputation of the developer.
+“AppCoin” ERC20 token is used by the developers to generate Revenues from In-App Purchases and to advertise their Apps to the users. From every advertising investment inside the app store, 85% goes to the user. The user can use those coins to buy items (in-app purchases) or to buy coins in the market, generating the return of the investment to the developers. In parallel, the User Acquisition and IAB transactions are used to establish the reputation of the developer.
 
 The design of the AppCoins Protocol rests on three main pillars: 
 
