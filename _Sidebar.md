@@ -1,21 +1,10 @@
-**Contracts**
-
-* [AddressProxy](https://github.com/AppStoreFoundation/asf-contracts/wiki/AddressProxy-contract)
-* [Advertisement](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-contract)
-* [AdvertisementStorage](https://github.com/AppStoreFoundation/asf-contracts/wiki/AdvertisementStorage-contract)
-* [AdvertisementFinance](https://github.com/AppStoreFoundation/asf-contracts/wiki/Advertisement-Finance-contract)
-* [AppCoinsIAB](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsIAB-contract)
-* [AppCoinsTimelock](https://github.com/AppStoreFoundation/asf-contracts/wiki/AppCoinsTimelock-contract)
-
-
-**Development**
-
-* [Getting Started](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#getting-started)
-* [Test](https://github.com/AppStoreFoundation/asf-contracts/blob/master/README.md#how-to-test)
-* [Contributing](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts)
-* [Commit message conventions](https://github.com/AppStoreFoundation/asf-contracts/wiki/Contributing-to-AppCoins-Protocol-smart-contracts#commit-message-conventions)
-* [Upgrading Advertisement contracts](https://github.com/AppStoreFoundation/asf-contracts/wiki/Upgrading-Advertisement-contracts)
-
-**Other**
-
-* [FAQ](https://github.com/AppStoreFoundation/asf-contracts/wiki/FAQ)
+* [Home](https://github.com/AppStoreFoundation/docs/wiki)
+ * [AppCoins Protocol Introduction](https://github.com/AppStoreFoundation/docs/wiki/Home:-AppCoins-Protocol-Introduction)
+* [App stores & OEMs Attribution](https://github.com/AppStoreFoundation/docs/wiki/App-stores-&-OEMs-Attribution)
+* [Payments](https://github.com/AppStoreFoundation/docs/wiki/Payments)
+ * [EIP681A single payment](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-single-payment)
+ * [In App Purchases Base](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
+ * [In App Purchases Extended](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases----Extended)
+* [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
+ * [UA Base](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Base)
+ * [UA Extended](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended)
