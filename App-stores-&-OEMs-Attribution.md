@@ -6,7 +6,7 @@ As represented in the image below, there are four distinct methods to fetch the 
  src="https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionTable.png"
  alt="Attribution Table"
 style="margin: auto; text-align: center; width: 100%"
-width="100%"
+margin="auto"
 />
 </p>
 
