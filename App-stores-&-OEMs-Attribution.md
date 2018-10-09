@@ -9,6 +9,7 @@ style="margin: auto; text-align: center; width: 100%"
 width="100%"
 />
 </p>
+
 **When the App wants to know what store or OEM is eligible for rewards it will follow the four steps sequentially. This means that the App will try the first method (Android DB + MAP) to get the the eligible store, if it fails, it then will try the second method (Install Broadcast) and so on. The same is applied to OEM.**
 
 #### The four available methods are:
