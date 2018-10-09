@@ -1,13 +1,11 @@
 ## The Attribution Process
 
 As represented in the image below, there are four distinct methods to fetch the Store and the OEM.
-<p>
+<p align="center">
 <img
  src="https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionTable.png"
  alt="Attribution Table"
 style="margin: auto; text-align: center; width: 100%"
-margin="auto"
-width="auto"
 />
 </p>
 
@@ -27,7 +25,7 @@ This method, The App with request either the Local storage or the design opratin
 #### 4. Android DB + MAP
 This method, The App with request either the Local storage or the design oprating system (data base) for the assign Store.
 
-<p>
+<p align="center">
 <img
  src="https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionOEMFlow.png"
  alt="Attribution OEM Flow"
