@@ -1,6 +1,9 @@
 ## The Attribution Process
 
-As represented in the image below, there are four distinct methods to fetch the Store and the OEM.
+When the App wants to know what Store or OEM is eligible for rewards it will follow four steps sequentially. This means that the App will try the first method (Android DB + MAP) to get the the eligible store, if it fails, then will try the second method (Install Broadcast) and so on. The same is applied to OEM.
+
+As represented in the image below, these are four distinct methods to fetch the Store and the OEM.
+
 <p align="center">
 <img
  src="https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionTable.png"
@@ -8,8 +11,6 @@ As represented in the image below, there are four distinct methods to fetch the 
 style="margin: auto; text-align: center; width: 100%"
 />
 </p>
-
-When the App wants to know what store or OEM is eligible for rewards it will follow the four steps sequentially. This means that the App will try the first method (Android DB + MAP) to get the the eligible store, if it fails, it then will try the second method (Install Broadcast) and so on. The same is applied to OEM.
 
 ### Available methods:
 
