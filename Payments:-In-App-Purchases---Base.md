@@ -68,7 +68,7 @@ appCoinsSdk.buy(SKU_GAS, this).subscribe(() -> {
 ```
 
 This method abstracts the developer from the communication between the SDK and the Wallet, which is implemented while being (fairly) compliant with the [EIP681](https://github.com/ethereum/EIPs/pull/681) (approved at DevCon3, so now ERC681). 
-The adaptation of EIP681 to the AppCoins ecosystem is called in this documentation EIP681A and is defined here.
+The adaptation of EIP681 to the AppCoins ecosystem is called in this documentation EIP681A and is defined [here](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(single-payment)).
 
 ### Artefacts used:
 * ASF SDK ([official documentation](https://github.com/AppStoreFoundation/asf-sdk/wiki/In-App-Billing-(IAB)-SDK))
