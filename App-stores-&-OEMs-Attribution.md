@@ -26,7 +26,7 @@ This method will check if there is a assigned Store or OEM in the device file.
 #### 4. APK File
 This method will check the installed APK file for the store and the OEM.
 
-The attribution flow can be represented in the following image:
+### The attribution flow can be represented in the following image:
 
 <p align="center">
 <img
