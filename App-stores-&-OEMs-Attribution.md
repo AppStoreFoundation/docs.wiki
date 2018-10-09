@@ -1,4 +1,4 @@
-** The Attribution Process
+## The Attribution Process
 
 ![Attribution Table](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionTable.png)
 ![Attribution OEM Flow](https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionOEMFlow.png)
