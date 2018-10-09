@@ -18,7 +18,5 @@ This method
 <img
  src="https://raw.githubusercontent.com/wiki/AppStoreFoundation/docs/imgs/AttributionOEMFlow.png"
  alt="Attribution OEM Flow"
- style="margin: auto; text-align: center"
-align="center"
-
+ align="center"
 />
