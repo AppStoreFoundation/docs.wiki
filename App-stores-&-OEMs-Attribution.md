@@ -14,16 +14,18 @@ When the App wants to know what store or OEM is eligible for rewards it will fol
 ### Available methods:
 
 #### 1. Android DB + MAP
-This method, The App with request either the Local storage or the design oprating system (data base) for the assign Store.
+This method, The App with request either the Local storage or operating system (data base) for the assign Store.
 
 #### 2. Install Broadcast
-When the app is installed, it broadcasts the store and the OEM. With this methods requests those values.
+When the app is installed, it broadcasts the store and the OEM. This methods fetchs those values.
 
 #### 3. Device file
 This method will check if there is a assigned Store or OEM in the device file.
 
 #### 4. APK File
 This method will check the installed APK file for the store and the OEM.
+
+The attribution flow can be represented in the following image:
 
 <p align="center">
 <img
