@@ -7,6 +7,7 @@ As represented in the image below, there are four distinct methods to fetch the 
  alt="Attribution Table"
 style="margin: auto; text-align: center; width: 100%"
 margin="auto"
+width="auto"
 />
 </p>
 
