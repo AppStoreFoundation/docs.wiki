@@ -3,7 +3,7 @@
 * [App stores & OEMs Attribution](https://github.com/AppStoreFoundation/docs/wiki/App-stores-&-OEMs-Attribution)
 * [Payments](https://github.com/AppStoreFoundation/docs/wiki/Payments)
   *  [IAP Base - Generic payment](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(generic-payment))
-     * [EIP681A interface](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(generic-payment))
+     * [EIP681A interface](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-interface)
      * [SDK ](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
   * [In App Purchases Extended](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases----Extended)
 * [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
