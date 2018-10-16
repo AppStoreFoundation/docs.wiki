@@ -1,6 +1,6 @@
 [![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
-## EIP681A 
+## EIP681A - Generic payment
 
 An EIP681A-compliant URI that triggers the payment of an in-app item has the structure shown below.
 ```
