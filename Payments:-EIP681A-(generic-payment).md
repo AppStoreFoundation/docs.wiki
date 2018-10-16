@@ -1,3 +1,7 @@
+[![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
 
+The basic payment interface with AppCoins Wallet is done using an URI (interface) that any Android App can call. That URI defines the basic information needed for a payment: amount, app package, developer wallet,...
 
-One of the use cases of the AppCoins Protocol is enabling in-app purchases (IAP) using Blockchain technology and the APPC token. By putting in-app purchases data in the Blockchain, developers can completely verify and validate purchases done by users in their apps. In addition, developers receive revenue generated from in-app purchases directly, thus avoiding the need for payment processing to be done by banks and by the app store, which means less fees and wait time.
+That URI follows the EIP681, with small changes. To differentiate those changes from the original standard, it's called EIP681A, where the "A" stands for AppCoins changes.
+
+The Android developer can build the URI manually or can use a SDK to make it easier.
