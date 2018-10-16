@@ -2,7 +2,7 @@
   * [AppCoins Protocol Introduction](https://github.com/AppStoreFoundation/docs/wiki/Home:-AppCoins-Protocol-Introduction)
 * [App stores & OEMs Attribution](https://github.com/AppStoreFoundation/docs/wiki/App-stores-&-OEMs-Attribution)
 * [Payments](https://github.com/AppStoreFoundation/docs/wiki/Payments)
-  * [EIP681A generic payment](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(single-payment))
+  * [EIP681A generic payment](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(generic-payment))
   * [In App Purchases Base](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
   * [In App Purchases Extended](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases----Extended)
 * [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
