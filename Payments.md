@@ -4,5 +4,5 @@ By putting in-app purchases data in the Blockchain, developers can completely ve
 
 An Android developer can change between two different ways to process an in-app purchase / payment:
 
-* Base (or EIP681A): an implementation where an App call the AppCoins wallet using a standard URI 
+* Base (or EIP681A) ![Protocol Base](https://github.com/AppStoreFoundation/docs/blob/master/images/protocol-base-bt.png): an implementation where an App call the AppCoins wallet using a standard URI 
 * Extended: include the management of SKUs server side, done in a similar (almost identical) way to Google Play or Amazon billing today
