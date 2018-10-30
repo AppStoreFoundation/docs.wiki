@@ -1,4 +1,6 @@
-== Request parameters
+[![Gitter chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/AppCoinsProject/Lobby)
+
+## Request parameters
 
 * TOKEN_ADDR: the address of the AppCoins token (FIXED)
 * CHAIN_ID: the id of the network used in the payment (FIXED, except in testing environment)
