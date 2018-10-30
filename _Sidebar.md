@@ -12,6 +12,7 @@
      * [Android intent](https://github.com/AppStoreFoundation/docs/wiki/Payments:-android-intent)
      * [SDK](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
   * [In App Purchases Extended](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases----Extended)
+     * [3rd party implementation - BDS](https://github.com/Aptoide/appcoins-iab-sample)
 * [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
   * [UA Base](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Base)
   * [UA Extended](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended)
