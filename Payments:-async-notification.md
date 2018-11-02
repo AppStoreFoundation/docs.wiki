@@ -30,4 +30,4 @@ https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064
 ####  Validate transaction resource
 The transaction resource in the body will be signed with your wallet private key. In order to validate if the signature match to the transaction resource data, one of the following libraries can be used:
 * (PHP) https://github.com/digitaldonkey/ecverify
-* (JS / Node) 
+* (JS / Node) [Javascript](https://github.com/AppStoreFoundation/docs/wiki/Payments:-JS-validation)
