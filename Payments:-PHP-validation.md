@@ -1,0 +1,41 @@
+### Validate signature belongs to the signing address
+
+To validate the signature belongs to the signing address, we can create a class Signature the will call the method recover from [Ethereum\EcRecover](https://github.com/digitaldonkey/ethereum-php/blob/f0ead696e7fe7f0e01ffcffeb6374ad3a8085f27/src/Ethereum.php):
+
+```
+<?php
+
+namespace Signature;
+
+use Ethereum\EcRecover;
+use Ethereum\DataType\EthD;
+ 
+ /**
+ * Class that validates sender signature
+ *
+ */
+class Signature
+{ 
+
+  /**
+   * @dataProvider ecRecover
+   *
+   * @param $address
+   * @param $message
+   * @param $signature
+   *
+   * @returns bool
+   *
+   * @throws \Exception
+   */
+    public function checkMatch($address, $message, $signature)
+    {
+      $recoveredAddr = Ethereum::personalEcRecover($message, new EthD($signature) );
+      $isEqual = $address ==  $recoveredAddr;
+      return $isEqual;
+    }
+
+}
+
+?>
+```
