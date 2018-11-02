@@ -3,7 +3,7 @@
 * [App stores & OEMs Attribution](https://github.com/AppStoreFoundation/docs/wiki/App-stores-&-OEMs-Attribution)
 * [Payments](https://github.com/AppStoreFoundation/docs/wiki/Payments)
   *  [One Step IAP](https://github.com/AppStoreFoundation/docs/wiki/One-Step-IAP)
-     * [HTTPS URI (preferential)](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-interface)
+     * [HTTPS URI (preferential)](https://github.com/AppStoreFoundation/docs/wiki/HTTPS-URI-(preferential))
         * [Request parameters](https://github.com/AppStoreFoundation/docs/wiki/Payments:-request-parameters)
         * [Sync response](https://github.com/AppStoreFoundation/docs/wiki/Payments:-sync-response)
         * [Samples](https://github.com/AppStoreFoundation/docs/wiki/Payments:-samples)
