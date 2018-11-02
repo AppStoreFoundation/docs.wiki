@@ -1,6 +1,6 @@
 ### Validate signature belongs to the signing address
 
-To validate the signature belongs to the signing address, we can create a class Signature the will call the method personalEcRecover from [Ethereum\EcRecover](https://github.com/digitaldonkey/ethereum-php/blob/f0ead696e7fe7f0e01ffcffeb6374ad3a8085f27/src/Ethereum.php):
+To validate the signature belongs to the signing address, we can create a class Signature that will call the method personalEcRecover from [Ethereum\EcRecover](https://github.com/digitaldonkey/ethereum-php/blob/f0ead696e7fe7f0e01ffcffeb6374ad3a8085f27/src/Ethereum.php):
 
 ```
 <?php
