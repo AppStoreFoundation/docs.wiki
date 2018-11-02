@@ -6,7 +6,7 @@ On top of the synchronous response, EIP681A payments provides an asynchronous no
 POST
 
 ####  HTTP request example
-https://www.igg.com/appcoins_ipn.php?out_trade_no=2082389608326064
+https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064
 
 ####  Parameters
 | Type | Name | Description | Schema | Example |
