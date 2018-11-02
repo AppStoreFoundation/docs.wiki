@@ -9,7 +9,7 @@
         * [Samples](https://github.com/AppStoreFoundation/docs/wiki/Payments:-samples)
         * [Async notification](https://github.com/AppStoreFoundation/docs/wiki/Payments:-async-notification)
         * [Error codes](https://github.com/AppStoreFoundation/docs/wiki/Payments:-error-codes)
-     * [Ethereum URI](https://github.com/AppStoreFoundation/docs/wiki/Payments:-android-intent)
+     * [Ethereum URI](https://github.com/AppStoreFoundation/docs/wiki/Ethereum-URI)
      * [SDK](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
   * [Advanced IAP (SKU)](https://github.com/AppStoreFoundation/docs/wiki/Advanced-IAP-(SKU))
      * [3rd party implementation - BDS](https://github.com/Aptoide/appcoins-iab-sample)
