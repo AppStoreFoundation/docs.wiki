@@ -11,7 +11,7 @@
         * [Error codes](https://github.com/AppStoreFoundation/docs/wiki/Payments:-error-codes)
      * [Android intent](https://github.com/AppStoreFoundation/docs/wiki/Payments:-android-intent)
      * [SDK](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases---Base)
-  * [Advanced IAP (SKU)](https://github.com/AppStoreFoundation/docs/wiki/Payments:-In-App-Purchases----Extended)
+  * [Advanced IAP (SKU)](https://github.com/AppStoreFoundation/docs/wiki/Advanced-IAP-(SKU))
      * [3rd party implementation - BDS](https://github.com/Aptoide/appcoins-iab-sample)
 * [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
   * [UA Base](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Base)
