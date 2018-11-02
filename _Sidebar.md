@@ -2,7 +2,7 @@
   * [AppCoins Protocol Introduction](https://github.com/AppStoreFoundation/docs/wiki/Home:-AppCoins-Protocol-Introduction)
 * [App stores & OEMs Attribution](https://github.com/AppStoreFoundation/docs/wiki/App-stores-&-OEMs-Attribution)
 * [Payments](https://github.com/AppStoreFoundation/docs/wiki/Payments)
-  *  [IAP Base - Generic payment](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-(generic-payment))
+  *  [One Step IAPt](https://github.com/AppStoreFoundation/docs/wiki/One-Step-IAP)
      * [EIP681A interface](https://github.com/AppStoreFoundation/docs/wiki/Payments:-EIP681A-interface)
         * [Request parameters](https://github.com/AppStoreFoundation/docs/wiki/Payments:-request-parameters)
         * [Sync response](https://github.com/AppStoreFoundation/docs/wiki/Payments:-sync-response)
