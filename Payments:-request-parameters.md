@@ -2,7 +2,7 @@
 
 ## HTTP (web) Intent
 
-EIP681A URI composition.
+The gateway URL:
 
 `https://apichain.blockchainds.com/payment/<TOKEN_ADDR>/<CHAIN_ID>/METHOD?value=XXX&address=XXX&data=XXX&iab_contract_address=XXX&callback_url=<ENDPOINT>`
 
