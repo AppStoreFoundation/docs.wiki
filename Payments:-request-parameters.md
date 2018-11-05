@@ -29,10 +29,8 @@ Data content before hexadecimal encode.
 | :--- | :---- | :--- | :---: | :---: | :--- |
 | domain | String | The application id, also known as package name. | Y | Y | *com.igg.android.lordsmobile* |
 | skuId | String | The id of the item being bought. | Y | Y | *sword.001* |
-| type | String | The type of the transaction. | Y | Y | *INAPP* or *DONATION* |
+| type | String | The type of the transaction. | Y | Y | *INAPP* or *INAPP_UNMANAGED* or *DONATION* |
 | payload | String | Additional information to be information to be sent if needed | N | Y | *100 Gems* |
-| mode | String | The mode used for the transaction | Y | N | *ONE-STEP* or *ADVANCED* |
-
 ## Callback URL
 
 The composition of the callback URL can contain as query string any parameter relevant to the transaction so the it can be handled on the developer's side. As an example the following url beside the endpoint contains also a transaction id relevant to the developer.
