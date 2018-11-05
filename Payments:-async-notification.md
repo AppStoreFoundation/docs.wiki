@@ -18,7 +18,7 @@ https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064
 | Body | transaction.status | Transaction status | string | "COMPLETED" |
 | Body | transaction.added | Transaction added timestmap | string | "2018-11-02 11:24:31.815136" |
 | Body | transaction.modified | Transaction modified timestmap | string | "2018-11-02 11:26:46.043137" |
-| Body | transaction.price.app | Transaction appc price | string | "1" |
+| Body | transaction.price.appc | Transaction price in AppCoins | string | "1" |
 | Body | transaction.price.currency | Transaction price currency | string | "USD" |
 | Body | transaction.price.value | Transaction price value | string | "0.1" |
 
