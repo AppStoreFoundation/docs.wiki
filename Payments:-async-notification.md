@@ -8,26 +8,30 @@ POST
 ####  HTTP request example
 https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064
 
-####  Parameters
+####  Parameters 
 | Type | Name | Description | Schema | Example |
 | ------ | ------ | ------ | ------ | ------ |
-| Body | signature | Transaction data signature| string | "0x7b87a3c4dd63bee43d4c88" |
-| Body | transaction.uid | Unique ID for transaction resource | string | "ApGuj5aRILeWka8P" |
-| Body | transaction.domain | Package name | string | "com.igg.android.lordsmobile" |
-| Body | transaction.product | Product name (aka sku) | string | "sword.001" |
-| Body | transaction.status | Transaction status | string | "COMPLETED" |
-| Body | transaction.added | Transaction added timestmap | string | "2018-11-02 11:24:31.815136" |
-| Body | transaction.modified | Transaction modified timestmap | string | "2018-11-02 11:26:46.043137" |
-| Body | transaction.price.appc | Transaction price in AppCoins | string | "1" |
-| Body | transaction.price.currency | Transaction price currency | string | "USD" |
-| Body | transaction.price.value | Transaction price value | string | "0.1" |
+| Body | signature | Notification signature based on transaction parameter| string | "0x7b87a3c4dd63bee43d4c88" 
+| Body | transaction | Transaction resource in json| string | |
 
-####  Parameters values
-| Name | Values |
-| ------ | ------ |
-| status | "COMPLETED", "CANCELED", "FAILED" |
+####  Transaction parameter fields 
+This parameter represents a transaction resource under a json string schema. This data is used to generate the signature parameter that we recommend to be validated as described on the '**Validate transaction resource**' section.
+
+ `{"uid":"ApGuj5aRILeWka8P","domain":"com.igg.android.lordsmobile","product":"sword.001","status":"COMPLETED","added":"2018-11-0211:24:31.815136","modified":"2018-11-0211:26:46.043137","price":{"appc":"1","currency":"USD","value":"0.1"}}`
+
+| Name | Description | Schema | Example |
+| ------ | ------ | ------ | ------ |
+| uid | Unique ID for transaction resource | string | "ApGuj5aRILeWka8P" |
+| domain | Package name | string | "com.igg.android.lordsmobile" |
+| product | Product name (aka sku) | string | "sword.001" |
+| status | Transaction status | string | "COMPLETED" or "CANCELED" or "FAILED" |
+| added | Transaction added timestmap | string | "2018-11-02 11:24:31.815136" |
+| modified | Transaction modified timestmap | string | "2018-11-02 11:26:46.043137" |
+| price.appc | Transaction price in AppCoins | string | "1" |
+| price.currency | Transaction price currency | string | "USD" |
+| price.value | Transaction price value | string | "0.1" |
 
 ####  Validate transaction resource
-The transaction resource in the body will be signed with your wallet private key. In order to validate if the signature match to the transaction resource data, one of the following libraries can be used:
-* (PHP) https://github.com/digitaldonkey/ecverify
-* (JS / Node) [Javascript](https://github.com/AppStoreFoundation/docs/wiki/Payments:-JS-validation)
+The transaction resource is signed with your wallet private key. In order to validate if the signature parameter match to the transaction parameter, one of the following examples can be used:
+* (PHP) [PHP validation](https://github.com/AppStoreFoundation/docs/wiki/Payments:-PHP-validation)
+* (JS / Node) [Javascript validation](https://github.com/AppStoreFoundation/docs/wiki/Payments:-JS-validation)
