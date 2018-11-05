@@ -23,7 +23,7 @@ The gateway URL:
 
 Data content before hexadecimal encode.
 
-`{"domain":XXX,"payload":XXX,"skuId":XXX,"type":XXX,"mode":XXX}`
+`{"domain":XXX,"payload":XXX,"skuId":XXX,"type":XXX}`
 
 | Parameter | Type | Description | Static | Optional | Example |
 | :--- | :---- | :--- | :---: | :---: | :--- |
