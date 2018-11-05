@@ -21,16 +21,16 @@ class Signature
    * @dataProvider ecRecover
    *
    * @param $address
-   * @param $message
+   * @param $transaction
    * @param $signature
    *
    * @returns bool
    *
    * @throws \Exception
    */
-    public function checkMatch($address, $message, $signature)
+    public function checkMatch($address, $transaction, $signature)
     {
-      $recoveredAddr = Ethereum::personalEcRecover($message, new EthD($signature) );
+      $recoveredAddr = Ethereum::personalEcRecover($transaction, new EthD($signature) );
       $isEqual = $address ==  $recoveredAddr;
       return $isEqual;
     }
