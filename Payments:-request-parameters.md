@@ -8,15 +8,15 @@ The gateway URL:
 
 ## Request parameters
 
-| Parameter | Type | Static | Optional | Example | Description |
+| Parameter | Type | Description | Static | Optional | Example |
 | :--- | :---- | :--- | :---: | :---: | :--- |
-| TRANSACTION_TYPE | String | Y | N | *inapp*, *inapp-unmanaged* or *donation* | The type of the transaction. |
-| value | Double | N | Y | *2.5* | The value in APPC (AppCoins) of the transaction. In Weis. |
-| to | String | Y | Y | *0xda99070eb09ab<br>6ab7e49866c390b<br>01d3bca9d516* | The wallet address of the receiver of the transaction. It can be overridden if does not match with the address defined for the given **domain**. |
-| product | String | Y | Y | *sword.001* | The id of the item being bought. |
-| domain | String | Y | Y | *com.mygamestudio.game* | The application id, also known as package name. |
-| data | String | N | Y | *100 Gems* | Additional information to be sent if needed. |
-| callback_url | String | N | Y | `https://mygamestudio.com/`<br>`appcoins?out_trade_no=1234` | The URL to be called after the transaction is completed. The URL is afterwards completed with additional parameters for purchase validation. |
+| TRANSACTION_TYPE | String | The type of the transaction. | Y | N | *inapp*, *inapp-unmanaged* or *donation* |
+| value | Double | The value in APPC (AppCoins) of the transaction. In Weis. | N | Y | *2.5* |
+| to | String | The wallet address of the receiver of the transaction. It can be overridden if does not match with the address defined for the given **domain**. | Y | Y | *0xda99070eb09ab<br>6ab7e49866c390b<br>01d3bca9d516* |
+| product | String | The id of the item being bought. | Y | Y | *sword.001* |
+| domain | String | The application id, also known as package name. | Y | Y | *com.mygamestudio.game* |
+| data | String | Additional information to be sent if needed. | N | Y | *100 Gems* |
+| callback_url | String | The URL to be called after the transaction is completed. The URL is afterwards completed with additional parameters for purchase validation. | N | Y | `https://mygamestudio.com/`<br>`appcoins?out_trade_no=1234` |
 
 ## Callback URL
 
