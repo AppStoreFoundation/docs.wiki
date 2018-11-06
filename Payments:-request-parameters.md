@@ -4,7 +4,7 @@
 
 The gateway URL:
 
-`https://apchain.blockchainds.com/payment/<TRANSACTION_TYPE>?value=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
+`https://apichain.blockchainds.com/payment/<TRANSACTION_TYPE>?value=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
 
 ## Request parameters
 
