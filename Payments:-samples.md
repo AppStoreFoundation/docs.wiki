@@ -5,16 +5,15 @@
 The URL data sample:
 
 | Parameter | Value | Description |
-| :--- | :---- |  :---- |
-| TOKEN_ADDR | 0xab949343e6c369c6b17c7ae302c1debd4b7b61c3 | Token smart contract address. Doesn't change.  | 
-| CHAIN_ID | 1 | Ethereum main net. Doesn't change. |
-| METHOD | buy | Smart contract method. Doesn't change.  |
-| value | 100000000000000000 | Value of the purchase, in Weis. May change in each request. |
-| address | 0xda99070eb09ab6ab7e49866c390b01d3bca9d516 | Address. Doesn't change.  |
-| iab_contract_address | 0xc885a478907e144a79e0b1d621391100b439e528 | IAB smart contract Address. Doesn't change.  |
-| data | {“domain”:”com.igg.android.lordsmobile","payload":"100 Gems”,"skuId":"generic","type":"INAPP"} | Hexadecimal encoded resulting in: 7b201c646f6d61696e201d3a201d636f6d2e6967672e616e64726f69642e6c6f7264736d6f62696c65222c227061796c6f6164223a223130302047656d73201d2c22736b754964223a2267656e65726963222c2274797065223a22494e415050227d | 
-
+| :--- | :---- | :--- |
+| TRANSACTION_TYPE | inapp | The type of the transaction. |
+| value | 2.5 | The value in APPC (AppCoins) of the transaction. In Weis. |
+| to | 0xab949343e6c369c6b17<br>c7ae302c1debd4b7b61c3 | The wallet address of the receiver of the transaction. It can be overridden if does not match with the address defined for the given **domain**. |
+| product | gems.001 | The id of the item being bought. |
+| domain | com.mygamestudio.game | The application id, also known as package name. |
+| data | 100 Gems | Additional information to be sent if needed. |
+| callback_url | `https://mygamestudio.com/appcoins?out_trade_no=1234` | The URL to be called after the transaction is completed. The URL is afterwards completed with additional parameters for purchase validation. |
 
 The URL sample
 
-`https://apichain.blockchainds.com/payment/0xab949343e6c369c6b17c7ae302c1debd4b7b61c3/1/buy?value=100000000000000000&address=0xda99070eb09ab6ab7e49866c390b01d3bca9d516&data=0x7b201c646f6d61696e201d3a201d636f6d2e6967672e616e64726f69642e6c6f7264736d6f62696c65222c227061796c6f6164223a223130302047656d73201d2c22736b754964223a2267656e65726963222c2274797065223a22494e415050227d&iab_contract_address=0xc885a478907e144a79e0b1d621391100b439e528 `
+`https://apchain.blockchainds.com/payment/inapp?value=2.50&to=0xab949343e6c369c6b17c7ae302c1debd4b7b61c3&product=gems.001&domain=com.mygamestudio.game&data=100+gems&callback_url=https://mygamestudio.com/appcoins?out_trade_no=1234`
