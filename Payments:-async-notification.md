@@ -17,12 +17,12 @@ https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064
 ####  Transaction parameter fields 
 This parameter represents a transaction resource under a json string schema. This data is used to generate the signature parameter that we recommend to be validated as described on the '**Validate transaction resource**' section.
 
- `{"uid":"ApGuj5aRILeWka8P","domain":"com.igg.android.lordsmobile","product":"sword.001","status":"COMPLETED","added":"2018-11-0211:24:31.815136","modified":"2018-11-0211:26:46.043137","price":{"appc":"1","currency":"USD","value":"0.1"}}`
+ `{"uid":"ApGuj5aRILeWka8P","domain":"com.mygamestudio.game","product":"sword.001","status":"COMPLETED","added":"2018-11-0211:24:31.815136","modified":"2018-11-0211:26:46.043137","price":{"appc":"1","currency":"USD","value":"0.1"}}`
 
 | Name | Description | Schema | Example |
 | ------ | ------ | ------ | ------ |
 | uid | Unique ID for transaction resource | string | "ApGuj5aRILeWka8P" |
-| domain | Package name | string | "com.igg.android.lordsmobile" |
+| domain | Package name | string | "com.mygamestudio.game" |
 | product | Product name (aka sku) | string | "sword.001" |
 | status | Transaction status | string | "COMPLETED" or "CANCELED" or "FAILED" |
 | added | Transaction added timestmap | string | "2018-11-02 11:24:31.815136" |
