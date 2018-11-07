@@ -20,14 +20,14 @@ The gateway URL:
 
 ## Callback URL
 
-The composition of the callback URL can contain as query string any parameter relevant to the transaction so the it can be handled on the developer's side. As an example the following url beside the endpoint contains also a transaction id relevant to the developer.
+The composition of the callback URL can contain as query string any parameter relevant to the transaction so that it can be handled on the developer's side. As an example, the following url beside the endpoint contains also a transaction id relevant to the developer.
 
 `https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064`
 
 
 ## Use cases Rules/Restrictions
 
-For each transaction type there are some ground rules that need to be taken in consideration, regarding the parameter combination, when building the URL to call the wallet.
+For each transaction type, there are some ground rules that need to be taken in consideration regarding the parameter combination, when building the URL to call the wallet.
 
 ### Transaction with product management (inapp)
 A transaction with product management requires at least the product identification and the package name of the application as below:
