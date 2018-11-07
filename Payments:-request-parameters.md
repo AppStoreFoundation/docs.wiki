@@ -57,4 +57,4 @@ A donation transaction requires at least the value for the transaction, the pack
 
 `https://apichain.blockchainds.com/transaction/donation?value=1.50&domain=com.developers.mygame&data=myUserName`
 
-*Note: The **to**, **product** and **callback_url** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the later.*
+*Note: The **to**, **product** and **callback_url** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the latter.*
