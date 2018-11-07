@@ -53,7 +53,7 @@ A transaction without product management requires at least the value for the tra
 *Note: Both the **to** and the **data** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the later.*
 
 ### Donation (donation)
-A donation transaction requires at least the value for the transaction the package name of the application to which we are donating to and the data filled with the username that is donating, as shown below:
+A donation transaction requires at least the value for the transaction, the package name of the application to which we are donating to and the data filled with the username that is donating, as shown below:
 
 `https://apichain.blockchainds.com/transaction/donation?value=1.50&domain=com.developers.mygame&data=myUserName`
 
