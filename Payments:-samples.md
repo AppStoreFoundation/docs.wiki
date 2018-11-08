@@ -16,4 +16,4 @@ The URL data sample:
 
 The URL sample
 
-`https://apchain.blockchainds.com/transaction/inapp?value=2.50&to=0xab949343e6c369c6b17c7ae302c1debd4b7b61c3&product=gems.001&domain=com.mygamestudio.game&data=100+gems&callback_url=https://www.mygamestudio.com/appcoins?out_trade_no=1234`
+`https://apichain.blockchainds.com/transaction/inapp?value=2.50&to=0xab949343e6c369c6b17c7ae302c1debd4b7b61c3&product=gems.001&domain=com.mygamestudio.game&data=100+gems&callback_url=https://www.mygamestudio.com/appcoins?out_trade_no=1234`
