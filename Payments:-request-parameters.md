@@ -36,7 +36,7 @@ A transaction with product management requires at least the product identificati
 
 For this type of transaction any combination is possible to be set, when it comes to the parameters definition, as long as the **product** identification and the **domain** are part of the url.
 
-### Transaction without product management (inapp-unmaneged)
+### Transaction without product management (inapp-unmanaged)
 A transaction without product management requires at least the value for the transaction and the package name of the application as below:
 
 `https://apichain.blockchainds.com/transaction/inapp-unmanaged?value=1.50&domain=com.developers.mygame`
