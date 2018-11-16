@@ -10,7 +10,7 @@ The gateway URL:
 
 | Parameter | Type | Description | Static | Optional | Example |
 | :--- | :---- | :--- | :---: | :---: | :--- |
-| TRANSACTION_TYPE | String | The type of the transaction. | Y | N | *inapp*, *inapp-unmanaged* or *donation* |
+| TRANSACTION_TYPE | String | The type of the transaction. | Y | N | *inapp*, *inapp_unmanaged* or *donation* |
 | value | Double | The value in APPC (AppCoins) of the transaction. | N | Y | *2.5* |
 | to | String | The wallet address of the receiver of the transaction. Attention: if your domain is registered on bds, this argument is ignored. | Y | Y | *0xda99070eb09ab<br>6ab7e49866c390b<br>01d3bca9d516* |
 | product | String | The id of the item being bought. | Y | Y | *sword.001* |
