@@ -31,7 +31,7 @@ There are some ground rules that need to be taken in consideration regarding the
 
 A transaction without product management requires at least the value for the transaction and the package name of the application as below:
 
-`https://apichain.blockchainds.com/transaction/inapp_unmanaged?value=1.50&domain=com.developers.mygame`
+`https://apichain.blockchainds.com/transaction/inapp?value=1.50&domain=com.developers.mygame`
 
 **Parameters possible combinations**
 
