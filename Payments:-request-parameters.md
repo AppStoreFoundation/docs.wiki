@@ -4,13 +4,12 @@
 
 The gateway URL:
 
-`https://apichain.blockchainds.com/transaction/<TRANSACTION_TYPE>?value=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
+`https://apichain.blockchainds.com/transaction/inapp?value=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
 
 ## Request parameters
 
 | Parameter | Type | Description | Static | Optional | Example |
 | :--- | :---- | :--- | :---: | :---: | :--- |
-| TRANSACTION_TYPE | String | The type of the transaction. | Y | N | *inapp*, *inapp_unmanaged* or *donation* |
 | value | Double | The value in APPC (AppCoins) of the transaction. | N | Y | *2.5* |
 | to | String | The wallet address of the receiver of the transaction. Attention: if your domain is registered on bds, this argument is ignored. | Y | Y | *0xda99070eb09ab<br>6ab7e49866c390b<br>01d3bca9d516* |
 | product | String | The id of the item being bought. | Y | Y | *sword.001* |
@@ -25,18 +24,10 @@ The composition of the callback URL can contain as query string any parameter re
 `https://www.mygamestudio.com/v1/appcoins_ipn.php?out_trade_no=2082389608326064`
 
 
-## Use cases Rules/Restrictions
+## Parameters restriction
 
-For each transaction type, there are some ground rules that need to be taken in consideration regarding the parameter combination, when building the URL to call the wallet.
+There are some ground rules that need to be taken in consideration regarding the parameter combination, when building the URL to call the wallet.
 
-### Transaction with product management (inapp)
-A transaction with product management requires at least the product identification and the package name of the application as below:
-
-`https://apichain.blockchainds.com/transaction/inapp?product=product_name&domain=com.developers.mygame`
-
-For this type of transaction any combination is possible to be set, when it comes to the parameters definition, as long as the **product** identification and the **domain** are part of the url.
-
-### Transaction without product management (inapp_unmanaged)
 A transaction without product management requires at least the value for the transaction and the package name of the application as below:
 
 `https://apichain.blockchainds.com/transaction/inapp_unmanaged?value=1.50&domain=com.developers.mygame`
@@ -51,10 +42,3 @@ A transaction without product management requires at least the value for the tra
 |  |  :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: |
 
 *Note: Both the **to** and the **data** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the later.*
-
-### Donation (donation)
-A donation transaction requires at least the value for the transaction, the package name of the application to which we are donating to and the data filled with the username that is donating, as shown below:
-
-`https://apichain.blockchainds.com/transaction/donation?value=1.50&domain=com.developers.mygame&data=myUserName`
-
-*Note: The **to**, **product** and **callback_url** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the latter.*
