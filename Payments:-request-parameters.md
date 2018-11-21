@@ -4,13 +4,14 @@
 
 The gateway URL:
 
-`https://apichain.blockchainds.com/transaction/inapp?value=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
+`https://apichain.blockchainds.com/transaction/inapp?value=XXX&currency=XXX&to=XXX&product=XXX&domain=XXX&data=XXX&callback_url=XXX`
 
 ## Request parameters
 
 | Parameter | Type | Description | Static | Optional | Example |
 | :--- | :---- | :--- | :---: | :---: | :--- |
-| value | Double | The value in APPC (AppCoins) of the transaction. | N | Y | *2.5* |
+| value | Double | The value in APPC (AppCoins by default) of the transaction. | N | Y | *2.5* |
+| currency | String | The currency in which the value is sent, if no currency is sent it is considered APPC (AppCoins). | N | Y | *USD* or *EUR* |
 | to | String | The wallet address of the receiver of the transaction. Attention: if your domain is registered on bds, this argument is ignored. | Y | Y | *0xda99070eb09ab<br>6ab7e49866c390b<br>01d3bca9d516* |
 | product | String | The id of the item being bought. | Y | Y | *sword.001* |
 | domain | String | The application id, also known as package name. | Y | Y | *com.mygamestudio.game* |
@@ -41,4 +42,4 @@ A transaction without product management requires at least the value for the tra
 |  |  :heavy_check_mark: | :heavy_check_mark: |  |
 |  |  :heavy_check_mark: | :heavy_check_mark: |  :heavy_check_mark: |
 
-*Note: Both the **to** and the **data** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the later.*
+*Note: The **currency**, **to** and **data** parameters are optional. In the case of the value set in the **to** parameter, if does not match the value defined as the wallet address for the given **domain**, the value is replaced with the later.*
