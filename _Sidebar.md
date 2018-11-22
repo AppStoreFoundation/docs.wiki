@@ -16,3 +16,4 @@
 * [User Acquisition](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition)
   * [UA Base](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Base)
   * [UA Extended](https://github.com/AppStoreFoundation/docs/wiki/User-Acquisition:-UA-Extended)
+* [Hybrid Transaction ID](https://github.com/AppStoreFoundation/docs/wiki/Hybrid-TxID-Documentation)
