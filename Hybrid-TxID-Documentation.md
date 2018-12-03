@@ -74,6 +74,21 @@ https://appcexplorer.io/transaction/0x475677ca105568dd0b6c08dbf9f6f65e80f81da8ea
 
     tx_id = '0x475677ca105568dd0b6c08dbf9f6f65e80f81da8ea2a79b370d108379020128b'
 
+Balance Sig
+----------
+The Balance Signature of the AppCoins Credits (Rewards) is built using the root hash of a Merkle Tree with the following childs:
+* address
+* amount in APPC
+
+![Balance Sig](https://github.com/AppStoreFoundation/docs/blob/master/images/BalanceSig.jpeg)
+
+Balance Sig - Example
+----------
+    address = '0x31a16aDF2D5FC73F149fBB779D20c036678b1bBD'
+    amount = '0.085'
+
+    balance_sig = '0xa11e89ac1c66c1e3e0b3f79f0ab51c28396546f4da0f434c5f60265afe982aa6'
+
 Python Code
 ----------
 The code needed to build the TxID (compute the Merkle Tree root hash) in Python3.5+ is the following:
@@ -98,6 +113,7 @@ The code needed to build the TxID (compute the Merkle Tree root hash) in Python3
 
     iap_txid = m_tree([amount, address, dev, store, oem, package_name, sku, timestamp, country])
     poa_txid = m_tree([bid_id, package_name, country, hash_ip, address, timestamps, nonces])
+    balance_sig = m_tree([address, amount])
 
     iap_a) = '0x' + keccak_256((amount + address).encode("utf8")).hexdigest()
     iap_e) = '0x' + keccak_256(country.encode("utf8")).hexdigest()
