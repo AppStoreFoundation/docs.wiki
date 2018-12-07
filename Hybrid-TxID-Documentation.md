@@ -89,6 +89,23 @@ Balance Sig - Example
 
     balance_sig = '0xa11e89ac1c66c1e3e0b3f79f0ab51c28396546f4da0f434c5f60265afe982aa6'
 
+Bonus
+----------
+The TxID of the Bonus given in AppCoins Credits (Rewards) is built using the root hash of a Merkle Tree with the following childs:
+* address
+* amount in Wei
+* timestamp as %Y-%m-%dT%H:%M:%S.%f
+
+![Balance Sig](https://github.com/AppStoreFoundation/docs/blob/master/images/BonusMerkleTree.jpeg)
+
+Bonus - Example
+----------
+    address = '0x31a16aDF2D5FC73F149fBB779D20c036678b1bBD'
+    amount = '2e+18'
+    timestamp = '2018-12-12T12:21:32'
+
+    TxID = '0xde49fd9ffc76d9fb3229d0d5a5bf92fb1c5dba313e9a528db69ff2c8a41c45b2'
+
 Python Code
 ----------
 The code needed to build the TxID (compute the Merkle Tree root hash) in Python3.5+ is the following:
@@ -114,6 +131,7 @@ The code needed to build the TxID (compute the Merkle Tree root hash) in Python3
     iap_txid = m_tree([amount, address, dev, store, oem, package_name, sku, timestamp, country])
     poa_txid = m_tree([bid_id, package_name, country, hash_ip, address, timestamps, nonces])
     balance_sig = m_tree([address, amount])
+    bonus_txid = m_tree([address, amount, timestamp])
 
     iap_a) = '0x' + keccak_256((amount + address).encode("utf8")).hexdigest()
     iap_e) = '0x' + keccak_256(country.encode("utf8")).hexdigest()
