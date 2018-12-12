@@ -6,5 +6,5 @@ The extension of the protocol have some centralised end points that do not rely 
 
 The implementation of the webservices that extend the protocol are developed by third parties. Current implementations:
 
-   * [BDS](https://github.com/Aptoide/appcoins-iab-sample)
+   * [BDS](https://docs.blockchainds.com/docs/android-native)
   
