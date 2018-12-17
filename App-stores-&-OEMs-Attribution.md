@@ -36,3 +36,12 @@ This method will check the installed APK file for the store and the OEM.
 width="100%"
 />
 </p>
+
+### Usecases 
+
+Different App Store use cases exist that can benefit of attribution:
+   * OEM Android app store: this store is pre-loaded in the device
+   * OTT (over-the-top) app store: side loaded by the user from the app store website
+   * Direct APK download site: APK of the app is downloaded directly by the user
+   * Developer's website: app / game developers make available the APK in their site
+   
