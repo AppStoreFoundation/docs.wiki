@@ -11,7 +11,7 @@ The TxID of the offchain IAP transactions (both Credit Card and APPC Credits) ar
 * timestamp as %Y-%m-%dT%H:%M:%S.%f
 * country
 
-![IAP Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/IAPMerkleTree.jpeg)
+![IAP Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/IAPTree.jpg)
 
 IAP Hybrid - Example
 ----------
@@ -51,7 +51,7 @@ The TxID of the PoA offchain transactions are built using the root hash of a Mer
 * 12 timestamps as [ts1, ts2, …, ts12]
 * 12 nonces as [nonce1, nonce2, …, nonce12]
 
-![PoA Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/PoAMerkleTree.jpeg)
+![PoA Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/PoATree.jpg)
 
 PoA Hybrid - Example
 ----------
@@ -74,37 +74,42 @@ https://appcexplorer.io/transaction/0x475677ca105568dd0b6c08dbf9f6f65e80f81da8ea
 
     tx_id = '0x475677ca105568dd0b6c08dbf9f6f65e80f81da8ea2a79b370d108379020128b'
 
-Balance Sig
+Web Topup & Wallet Topup
 ----------
-The Balance Signature of the AppCoins Credits (Rewards) is built using the root hash of a Merkle Tree with the following childs:
+The TxID of the Topup transactions (both Web and Wallet) are built using the root hash of a Merkle Tree with the following childs:
+* amount in Wei
 * address
-* amount in APPC
+* timestamp as %Y-%m-%dT%H:%M:%S.%f
+* country
 
-![Balance Sig](https://github.com/AppStoreFoundation/docs/blob/master/images/BalanceSig.jpeg)
+![Topup Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/TopupTree.jpg)
 
-Balance Sig - Example
+Bonus Hybrid
 ----------
-    address = '0x31a16aDF2D5FC73F149fBB779D20c036678b1bBD'
-    amount = '0.085'
-
-    balance_sig = '0xa11e89ac1c66c1e3e0b3f79f0ab51c28396546f4da0f434c5f60265afe982aa6'
-
-Bonus
-----------
-The TxID of the Bonus given in AppCoins Credits (Rewards) is built using the root hash of a Merkle Tree with the following childs:
+The TxID of the Bonus transactions are built using the root hash of a Merkle Tree with the following childs:
 * address
 * amount in Wei
 * timestamp as %Y-%m-%dT%H:%M:%S.%f
 
-![Balance Sig](https://github.com/AppStoreFoundation/docs/blob/master/images/BonusMerkleTree.jpeg)
+![Bonus Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/BonusTree.jpg)
 
-Bonus - Example
+Transfer Hybrid
 ----------
-    address = '0x31a16aDF2D5FC73F149fBB779D20c036678b1bBD'
-    amount = '2e+18'
-    timestamp = '2018-12-12T12:21:32'
+The TxID of the APPC Credits Transfers are built using the root hash of a Merkle Tree with the following childs:
+* amount in Wei
+* address
+* user
+* timestamp as %Y-%m-%dT%H:%M:%S.%f
 
-    TxID = '0xde49fd9ffc76d9fb3229d0d5a5bf92fb1c5dba313e9a528db69ff2c8a41c45b2'
+![Transfer Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/TransferTree.jpg)
+
+APPC Credits Balance Signature
+----------
+The Balance Signature sent to the blockchain to prove ownership of the APPC Credits is built using the root hash of a Merkle Tree with the following childs:
+* address
+* balance in APPC
+
+![Balance Signature Merkle Tree](https://github.com/AppStoreFoundation/docs/blob/master/images/BalanceSigTree.jpg)
 
 Python Code
 ----------
